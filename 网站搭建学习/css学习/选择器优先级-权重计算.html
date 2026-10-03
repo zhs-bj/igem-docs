@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        /* (行内，id，类，标签) */
+
+        /* (0,1,0,1)  权重最高 */
+        div #one {
+            color: red;
+        }
+
+        /* (0,0,2,0) */
+        .father .son {
+            color: green;
+        }
+
+        /* (0,0,1,1) */
+        .father p {
+            color: blue;
+        }
+
+        /* (0,0,0,2) */
+        div p {
+            color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="father">
+        <p class="son" id="one">我是一个p标签</p>
+    </div>
+</body>
+</html>

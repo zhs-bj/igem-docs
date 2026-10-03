@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 获取一个用户输入的整数，然后通过程序显示这个数是奇数还是偶数
+
+        let num = + prompt("请输入一个整数："); // 也可以通过parseInt()来转换为整数，或者Number()来转换为数值
+        if(num % 2 === 0){
+            alert(num + "是偶数");
+        } else if (num % 2 === 1 ){
+            alert(num + "是奇数");
+        } else {
+            alert("请输入一个整数"); //输入的不是数值，比如NaN，也可以通过isNaN()来判断；或者输入小数
+        }
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

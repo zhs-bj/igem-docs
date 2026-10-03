@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.133 --> 00:00:01.400
+As we travel through the
+
+00:00:01.400 --> 00:00:03.400
+intricate lens of the microscope
+
+00:00:03.733 --> 00:00:06.133
+on the surface of every living cell
+
+00:00:06.800 --> 00:00:09.133
+unfolds an undiscovered forest
+
+00:00:11.266 --> 00:00:13.000
+beyond DNA and proteins
+
+00:00:13.800 --> 00:00:17.533
+thrives the third language of life —— glycans
+
+00:00:19.533 --> 00:00:20.966
+Blooming like blossoms
+
+00:00:21.733 --> 00:00:23.700
+each unique structure has
+
+00:00:23.700 --> 00:00:25.533
+different biological functions
+
+00:00:26.400 --> 00:00:29.666
+guiding antibody recognition and immune targeting
+
+00:00:30.266 --> 00:00:33.100
+However, tailoring specific glycan profiles within
+
+00:00:33.100 --> 00:00:35.666
+host cells remains an challenging task
+
+00:00:36.133 --> 00:00:38.700
+Glycosylation relies on random enzyme
+
+00:00:38.700 --> 00:00:41.200
+collisions inside the Golgi apparatus
+
+00:00:41.766 --> 00:00:45.533
+Testing one gene insertion at a time is a slow hit
+
+00:00:45.533 --> 00:00:48.300
+or miss struggle that rarely yields the target
+
+00:00:49.500 --> 00:00:52.000
+To break through this fundamental barrier
+
+00:00:52.300 --> 00:00:53.933
+we created GlycoGarden
+
+00:00:54.400 --> 00:00:56.500
+a programmable platform for
+
+00:00:56.500 --> 00:01:00.400
+synthetic glycosylation based on yeast
+
+00:01:00.400 --> 00:01:01.766
+our logic is clear
+
+00:01:02.466 --> 00:01:05.466
+We start by knocking out the OCH1 gene
+
+00:01:05.900 --> 00:01:07.100
+clearing the background
+
+00:01:08.666 --> 00:01:11.300
+Promoters of varied strengths yield
+
+00:01:11.300 --> 00:01:13.400
+rich diversity in glycan abundance
+
+00:01:15.133 --> 00:01:17.766
+Targeted localization signals guide
+
+00:01:17.766 --> 00:01:20.200
+enzymes to different Golgi compartments
+
+00:01:21.066 --> 00:01:24.066
+Diverse catalytic domains offer flexible
+
+00:01:24.066 --> 00:01:26.300
+option for attaching monosaccharides
+
+00:01:26.666 --> 00:01:28.266
+Through random recombination
+
+00:01:28.466 --> 00:01:31.533
+we will unlock a massive living library of glycans
+
+00:01:31.766 --> 00:01:33.133
+What can that enable
+
+00:01:33.466 --> 00:01:34.466
+For disease research
+
+00:01:34.566 --> 00:01:37.766
+GlycoGarden could model cancer-associated glycans
+
+00:01:37.933 --> 00:01:39.300
+For molecular screening
+
+00:01:39.333 --> 00:01:42.666
+it profiles antibody affinity across glycan diversity
+
+00:01:42.800 --> 00:01:44.300
+And for protein engineering
+
+00:01:44.300 --> 00:01:46.866
+it coats proteins with custom glycans
+
+00:01:47.966 --> 00:01:50.866
+Ultimately we hope to make glycan research
+
+00:01:50.966 --> 00:01:53.400
+more accessible and reproducible
+
+00:01:54.000 --> 00:01:56.200
+From complexity to control
+
+00:01:56.533 --> 00:01:58.133
+this is GlycoGarden

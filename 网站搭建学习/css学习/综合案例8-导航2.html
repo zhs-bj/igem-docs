@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        a {
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+            width: 200px;
+            height: 100px;
+            line-height: 70px;
+            color: white;
+            background-size: 100% 100%;
+        }
+        /* 每个a的背景图都不同，需要单独找 */
+        .one {           
+            background-image: url(../docs-demo/public/导航栏1.png);
+        }
+        .two {
+            background-image: url(../docs-demo/public/导航栏2.png);
+        }
+        .three {
+            /* line-height: 80px; */
+            background-image: url(../docs-demo/public/导航栏3.png);
+        }
+        .four {
+            background-image: url(../docs-demo/public/导航栏4.png);
+        }
+        .five {
+            background-image: url(../docs-demo/public/导航栏5.png);
+        }
+        .one:hover {
+            background-image: url(../docs-demo/public/导航栏2.png);
+        }
+
+    </style>
+</head>
+<body>
+    <a href="#" class="one">五彩导航</a>
+    <a href="#" class="two">五彩导航</a>
+    <a href="#" class="three">五彩导航</a>
+    <a href="#" class="four">五彩导航</a>
+    <a href="#" class="five">五彩导航</a>
+</body>
+</html>

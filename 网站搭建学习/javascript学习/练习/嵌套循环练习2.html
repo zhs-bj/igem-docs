@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //求100以内的所有质数
+        for(let num = 2; num <= 100; num++){
+            let isPrime = true; // 假设num是质数
+            for(let i = 2; i <= num** .5; i++){
+                if(num % i === 0){
+                    isPrime = false; // num不是质数
+                    break;
+                }
+            }
+            if(isPrime){
+                console.log(num);
+            }
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

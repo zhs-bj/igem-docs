@@ -1,0 +1,27 @@
+services:
+  flask:
+    image: chc1234567890/fudanigem2024:1.0.0
+    ports:
+      - "5000:5000"
+    restart: always
+    depends_on:
+      - parthub
+    environment:
+      - SERVER_URL=bolt://parthub:7687
+      - SERVER_USER=neo4j
+      - SERVER_PASSWORD=igem2024
+  parthub:
+    image: neo4j:5.11
+    restart: always
+    environment:
+      - NEO4J_AUTH=neo4j/igem2024
+      - NEO4J_PLUGINS=["graph-data-science"]
+      - NEO4J_dbms_security_procedures_allowlist=gds.*
+      - NEO4J_dbms_security_procedures_unrestricted=gds.*
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    deploy:
+      resources:
+        reservations:
+          memory: 2G

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 获取男生的数据（身高，财富，颜值）
+        let height = + prompt("请输入男生的身高（cm）：");
+        let wealth = + prompt("请输入男生的财富（万元）：");
+        let face = + prompt("请输入男生的颜值（像素）：");
+
+        if(isNaN(height) || isNaN(wealth) || isNaN(face)){
+            alert("请输入有效的数据！");
+        } else {
+            if(height >= 180 && wealth >= 1000 && face >= 500){
+                alert("我一定要嫁给他");
+            } else if (height >= 180 || wealth >= 1000 || face >= 500){
+                alert("好吧，比上不足比下有余");
+            } else {
+                alert("不嫁！");
+            }
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

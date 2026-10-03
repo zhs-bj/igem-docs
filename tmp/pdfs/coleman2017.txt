@@ -1,0 +1,541 @@
+                                                                                                             Printed droplet microfluidics for on demand dispensing
+                                                                                                             of picoliter droplets and cells
+                                                                                                             Russell H. Colea,b, Shi-Yang Tanga, Christian A. Siltanena, Payam Shahia, Jesse Q. Zhanga,b,c, Sean Pousta,
+                                                                                                             Zev J. Gartnera,d,1, and Adam R. Abateb,d,1
+                                                                                                             a
+                                                                                                               Department of Pharmaceutical Chemistry, University of California, San Francisco, CA 94143; bDepartment of Bioengineering and Therapeutic Sciences,
+                                                                                                             California Institute for Quantitative Biosciences, University of California, San Francisco, CA 94158; cUC Berkeley-UCSF Graduate Program in Bioengineering,
+                                                                                                             University of California, San Francisco, CA 94158; and dChan Zuckerberg Biohub, San Francisco, CA 94158
+
+                                                                                                             Edited by David A. Weitz, Harvard University, Cambridge, MA, and approved July 10, 2017 (received for review March 20, 2017)
+
+                                                                                                             Although the elementary unit of biology is the cell, high-throughput            the precise single-cell dispensing of FACS, and the scalability
+                                                                                                             methods for the microscale manipulation of cells and reagents are               and single-cell sensitivity of droplet microfluidics.
+                                                                                                             limited. The existing options either are slow, lack single-cell specific-
+                                                                                                             ity, or use fluid volumes out of scale with those of cells. Here we             Results
+                                                                                                             present printed droplet microfluidics, a technology to dispense                 A Microfluidic Robot for Droplets and Single-Cell Dispensing. Mi-
+                                                                                                             picoliter droplets and cells with deterministic control. The core               croliter pipetting has become a universal tool in biology due to
+                                                                                                             technology is a fluorescence-activated droplet sorter coupled to a              its ability to deliver precise volumes of multiple reagents into
+                                                                                                             specialized substrate that together act as a picoliter droplet and              well plate reactors for subsequent assays. These tools are easily
+                                                                                                             single-cell printer, enabling high-throughput generation of intricate           reconfigurable using software, allowing the same instrument to
+                                                                                                             arrays of droplets, cells, and microparticles. Printed droplet micro-           be used in applications as diverse as studying cancer cells to
+                                                                                                             fluidics provides a programmable and robust technology to construct             engineering bacteria with unnatural properties (2, 3), and are
+                                                                                                             arrays of defined cell and reagent combinations and to integrate                now broadly used across the biomedical sciences.
+                                                                                                             multiple measurement modalities together in a single assay.                        Microliter fluid handlers, however, retain two major functional
+                                                                                                                                                                                             limitations: the microliter volumes required limit the number of
+                                                                                                                                |
+                                                                                                             single-cell analysis droplet microfluidics   | fluorescence-activated droplet   reactions that can be performed, and the methods for dispensing
+                                                                                                                    |               |
+                                                                                                             sorting cell printing droplet array                                             liquids are not optimized to deliver precise numbers of individual
+                                                                                                                                                                                             particles or cells. To increase throughput, volume must scale
+
+                                                                                                             A     lthough the basic building block of life is the cell, humans
+                                                                                                                   comprise trillions of molecularly distinct cells whose interac-
+                                                                                                                                                                                             down, which is the core concept of droplet microfluidics: a field
+                                                                                                                                                                                             that studies reactions in picoliter droplets six orders of magnitude
+Downloaded from https://www.pnas.org by 23.174.104.44 on September 29, 2026 from IP address 23.174.104.44.
+
+
+
+
+                                                                                                             tions give rise to the functional properties of our bodies. A more              smaller than fluid volumes typical in microtiter plates. By oper-
+                                                                                                             detailed understanding of this network of interacting cells is                  ating at the scale of individual cells, droplet microfluidics affords
+                                                                                                             re+quired to reveal the etiology of human disease and to enable the             massive increases in speed and reaction number compared with
+                                                                                                             regenerative medicines of the future, yet its complexity defies de-             microliter pipetting. Additionally, by combining droplet micro-
+                                                                                                             tailed study in situ. However, current techniques for cell manipu-              fluidics with an inline fluorescence-activated droplet sorter, it
+                                                                                                             lation, isolation, and combination are rudimentary and of limited               becomes possible to ensure that every droplet contains one and
+                                                                                                             value for high-throughput studies, particularly when multiple cells             only one cell. However, droplet microfluidics remains an in-
+                                                                                                             of different types are required for the phenomena of interest.                  complete solution for picoliter fluid handling, even when com-
+                                                                                                                Cell suspensions can be loaded into microfluidic droplets or                 bined with inline droplet sorters. Specifically, the process of
+                                                                                                             wells to isolate large numbers of cells, yet the uncontrolled and               forming, combining, sorting, and analyzing picoliter droplets re-
+                                                                                                             statistical nature of cell loading leads to many volumes that are               quires custom microfluidic devices unique to each task. Therefore,
+                                                                                                             unusable because they are empty or contain undesired cellular                   each new task requires a new device and an expert to design, build,
+                                                                                                             contents. Deterministic dispensing to well plates with fluorescence-
+                                                                                                             activated cell sorting is an efficient single-cell handling technique,              Significance
+                                                                                                             although depositing cells into microliter volumes precludes many
+                                                                                                             advantages of assays in small volumes, complicating the formation                   Single-cell biology requires the ability to construct experiments
+                                                                                                             of direct cellular contacts and diluting secreted molecules to non-                 with single-cell precision, large numbers, and extremely small
+                                                                                                             physiological concentrations. Tackling problems with increased                      fluid volumes. To address this need, we have developed a new
+                                                                                                             cellular complexity requires that biologically meaningful experi-                   technology, printed droplet microfluidics, which encapsulates
+                                                                                                             ments be carefully constructed and performed with massive re-                       reagents and single cells in picoliter droplets, then actively
+                                                                                                             ductions in reactor volume and significant increases in throughput.                 selects and deposits desired droplets in an arrayed format on a
+                                                                                                                In this paper, we address this fundamental limitation of cur-                    printing substrate. This technology enables the construction of
+                                                                                                             rent technologies using printed droplet microfluidics (PDM), a                      a large number of relevant single-cellular and multicellular
+                                                                                                             kind of microfluidics that prints droplets containing reagents and                  experiments and enables new methods of detection.
+                                                                                                             cells to defined arrays, where they can be deterministically
+                                                                                                             combined and manipulated. The core of the approach is a                         Author contributions: R.H.C., Z.J.G., and A.R.A. designed research; R.H.C., S.-Y.T., C.A.S.,
+                                                                                                             fluorescence-activated droplet sorter (1) acting as an intelligent              P.S., J.Q.Z., and S.P. performed research; C.A.S. and P.S. contributed new reagents/analytic
+                                                                                                                                                                                             tools; R.H.C. and S.-Y.T. analyzed data; and R.H.C., Z.J.G., and A.R.A. wrote the paper.
+                                                                                                             cell and droplet dispenser coupled with a motorized stage.
+                                                                                                                                                                                             Conflict of interest statement: R.H.C., Z.J.G., and A.R.A. are shareholders in Scribe Biosci-
+                                                                                                             Candidate droplets are cycled through the instrument and                        ences, Inc., a company incorporated to commercialize the printed droplet microfluidics
+                                                                                                             scanned to determine their contents, then printed to a substrate                technology described in this paper.
+                                                                                                             if a droplet contains the reagent or cell required for a given                  This article is a PNAS Direct Submission.
+                                                                                                             position in the array. In this way, droplet printing is made de-                1
+                                                                                                                                                                                              To whom correspondence may be addressed. Email: arabate@gmail.com or zev.gartner@
+                                                                                                             terministic by intelligent sorting, allowing the construction of cell            ucsf.edu.
+                                                                                                             and reagent arrays of unprecedented intricacy. PDM combines                     This article contains supporting information online at www.pnas.org/lookup/suppl/doi:10.
+                                                                                                             the control and generality of microliter pipetting in well plates,              1073/pnas.1704020114/-/DCSupplemental.
+
+
+
+                                                                                                             8728–8733 | PNAS | August 15, 2017 | vol. 114 | no. 33                                                                www.pnas.org/cgi/doi/10.1073/pnas.1704020114
+                                                                                                             and operate it. To improve fluid handling in biological studies, a                        of workflows that require reagent additions to occur at different
+                                                                                                             new approach is required that achieves the throughput and scal-                           times. In PDM, addition can be accomplished by hovering over a
+                                                                                                             ability of droplet microfluidics, while retaining the flexibility and                     printing position and dispensing additional droplets (Fig. S2B).
+                                                                                                             reconfigurability of microliter fluid handlers.                                           Each dispensed droplet is pulled to the trap minimum, where it
+                                                                                                                Several technologies have been developed for the controlled                            immediately electrocoalesces with the droplet already positioned
+                                                                                                             and flexible manipulation of microfluidic droplets. Digital micro-                        there. The ease with which PDM can perform deterministic and
+                                                                                                             fluidics uses electrowetting to move, combine, and split nanoliter-                       programmable addition of reagents to preexisting droplets makes it
+                                                                                                             scale droplets on specialized substrates and have been used to                            possible to perform a suite of manipulations that are too imprac-
+                                                                                                             prepare samples for sequencing (4) and to probe intercellular                             tical to reliably perform with flowing droplet microfluidics.
+                                                                                                             signaling on the single-cell level (5). A number of approaches have                          Droplet dispensing and addition are the basic operations for gen-
+                                                                                                             used open-ended microfluidic devices to dispense nanoliter vol-                           erating arrays with defined composition. Often, the next step in an
+                                                                                                             umes to substrates (6, 7). Although these technologies enable                             experiment is to image the array and, in some cases, recover select
+                                                                                                             droplet microfluidics in arrayed formats, the ability to manipulate                       droplets for further study, such as additional rounds of culture or se-
+                                                                                                             single cells and rapidly switch reagents is lacking.                                      quencing. Recovery can be accomplished by simply vacuuming the
+                                                                                                                We have therefore developed a microfluidics technique that                             droplet from the substrate, even with the electric field on (Fig. S2C).
+                                                                                                             further breaks through the constraints of conventional droplet                            Recovery of mass numbers of droplets from a printed array via suction
+                                                                                                             microfluidics. Our method, PDM, miniaturizes array pipetting to                           requires that a suction nozzle raster over the entire print substrate.
+                                                                                                             the picoliter scale. The core of the technology is a microfluidic                         With the current hardware, indiscriminate recovery of droplets from
+                                                                                                             sorting-on-demand device that acts as a deterministic picoliter                           the array can be performed at ∼4 Hz and is essentially limited by the
+                                                                                                             droplet dispenser on a motorized substrate (Fig. 1). The key at-                          rate of stage movement. Recovery of contents from individual positions
+                                                                                                             tribute of this device is that it can select a specific droplet from a                    and placement of these fluid volumes into specific wells in a well plate
+                                                                                                             set of candidates and dispense it to a substrate (Fig. S1A, device                        is slower to allow for the transit of individual droplets to a unique
+                                                                                                             schematic, and Fig. S1B). It does this in a completely deterministic                      external location and can be performed at ∼0.1 Hz.
+                                                                                                             and programmable fashion, allowing the printing of intricately
+                                                                                                             defined arrays of picoliter to nanoliter volumes based on a soft-                         Programmed Printing of Intricate Droplet Arrays. Microliter pipetting
+                                                                                                             ware encoded print file. Moreover, it is fast, selecting from a set of                    is used universally in the biomedical sciences due to its flexibility and
+                                                                                                             candidate droplets at up to kilohertz frequencies (8).                                    the control with which it can combine multiple reagents. Picoliter
+                                                                                                                To implement a microfluidic sorter as a droplet printer, we over-                      dispensing technologies such as PDM must thus be able to create
+                                                                                                             came several technical challenges. Foremost, droplet sorting requires                     arrays of comparable definition and complexity to ensure similarly
+                                                                                                             oil as a carrier phase that must be displaced for the droplets to reach                   broad utility. Competing technologies for scaling-down reagent
+                                                                                                             the substrate. To overcome the viscous and buoyancy forces that                           transfers rely on inkjet or acoustic dispensing (11), yet these tech-
+                                                                                                             would slow or prevent deposition of droplets, we require a counter-                       nologies are used to construct experiments at microliter scales to
+Downloaded from https://www.pnas.org by 23.174.104.44 on September 29, 2026 from IP address 23.174.104.44.
+
+
+
+
+                                                                                                             force to pull the droplets to the print locations. A simple and general                   prevent rapid droplet dehydration. Furthermore, constructing com-
+                                                                                                             technique for this is dielectrophoresis, commonly used to pull con-                       binatorial experiments requires either additional printing channels or
+                                                                                                             ductive droplets in oil for high-speed sorting (1). To implement                          a time-consuming reagent switchover step, a proposition that
+                                                                                                             dielectrophoretic trapping, we construct a substrate consisting of an                     becomes onerous for highly combinatorial screens. By contrast, PDM
+                                                                                                             array of bipolar electrodes under a thin sheet of dielectric (Fig. S1C).                  switches elegantly between reagents contained in a mixed emulsion
+                                                                                                             When energized, the electrodes emit field extending above the sub-                        ink by dielectrophoretic droplet sorting, possible at kHz rates (8).
+                                                                                                             strate, causing droplets to settle into nanowells patterned on top of                        The current system print rate is related to three relevant delay
+                                                                                                             the dielectrophoretic traps where they are immobilized (Fig. S1D).                        times: the wait time for a desired droplet to enter the detection
+                                                                                                                                                                                                       region of the print head, the droplet travel time from the print
+                                                                                                             Fundamental Fluidic Operations. Single-droplet delivery is accom-                         head sorting junction to the printing substrate, and the time for
+                                                                                                             plished by positioning the outlet nozzle of the sorter above a                            the stage to move from one nanowell array position to the next.
+                                                                                                             dielectrophoretic target, dispensing a single droplet by activating                       For the system described here, droplets are typically generated or
+                                                                                                             a dielectrophoretic field in the print head to divert a droplet to                        reinjected at 50–100 Hz, leading to wait times of 10–20 mS be-
+                                                                                                             the exit channel. The droplet is pulled into the trap minimum,                            tween uniform dye droplets and 0.2–0.4 S between droplets en-
+                                                                                                             displacing the oil as it reaches, and touches, the substrate (Fig.                        capsulating single cells (at 1:20 limiting dilution). The travel time
+
+
+
+                                                                                                                                                                                                                                                                                                 ENGINEERING
+                                                                                                             S2A). The substrate electrodes are covered by an insulating film                          for a droplet to reach the substrate is ∼0.1 S, and the mechanical
+                                                                                                             to prevent current flow within an immobilized droplet.                                    stage can move between positions 400 μm apart in 0.25 S. Our
+                                                                                                                A persistent challenge in droplet microfluidics is that it is diffi-                   control algorithm enables droplets to be sorted with a fixed time
+                                                                                                             cult to add many reagents to preexisting droplets. Current meth-                          delay, so that the 0.1 S of droplet travel occurs during stage
+                                                                                                             ods, such as coalescence (9) and picoinjection (10), are effective for                    movement, and does not limit the maximum 4-Hz print rate of the
+                                                                                                             a limited number of additions and not well suited for the multitude                       system when droplet delay times are short. Because multiple
+
+
+                                                                                                                   Encapsulation                                Spacer        Bias              Sorting                 Positive drops
+                                                                                                                                                                 oil          oil              electrode
+                                                                                                                                                                                                                                                                               Oil moat
+                                                                                                                                                                                                                                                                                Substrate
+                                                                                                                                                                                                                                Print nozzle
+
+                                                                                                                                                                                     Fiber optics                             Waste
+                                                                                                                                                                                      detector                                                    Mechanized XY stage
+
+
+                                                                                                             Fig. 1. The printer consists of a sorter-based print head that selectively dispenses microfluidic droplets to a substrate under a cover of oil. The printing process is automated
+                                                                                                             by coupling the print head to a motorized stage. Deterministic combinations of cells and reagents can be formed at each location through additive droplet printing.
+
+
+                                                                                                             Cole et al.                                                                                                        PNAS | August 15, 2017 | vol. 114 | no. 33 | 8729
+                                                                                                             droplets can be sorted and en route to the substrate at a given                    green population gates, allowing the instrument to print them in a
+                                                                                                             time, printing multiple dye droplets to a position requires that the               deterministic fashion following the print file.
+                                                                                                             print nozzle hover over the print substrate for the additional                        The simplest printing pattern is an array of identical droplets
+                                                                                                             sorting time associated with these droplets. For cell experiments in               with identical contents. To print this array, we program four green
+                                                                                                             this work, we chose extremely selective gates to eliminate the                     droplets to be printed into every array position in the print file and
+                                                                                                             possibility of sorting cell doublets, which in turn limited the                    print the file. The instrument follows the program, sorting 4 green
+                                                                                                             availability of desired cells to ∼1 Hz. Although beyond the scope                  droplets into every spot on the array, yielding a uniform pop-
+                                                                                                             of the proof of concept experiments demonstrated in this work,                     ulation of 100 green droplets, each composed of 4 combined
+                                                                                                             increasing printing throughput requires several straightforward                    droplets and each immobilized in a nanowell structure located
+                                                                                                             system modifications. Our laboratory has demonstrated dielec-                      above a dielectrophoretic trap (Fig. 2B). Uniform sets of micro-
+                                                                                                             trophoretic droplet sorting at rates of up to 30 kHz (8), so                       scale reactors like this, however, can be created with many
+                                                                                                             detecting and sorting droplets at 10–100× greater frequencies is                   methods, including common microfluidic droplet generation,
+                                                                                                             readily achievable by increasing oil and reagent flows. Similarly,                 passive filling of nanoliter wells, or slip-chip systems (13–15). A
+                                                                                                             the time scale for droplet travel to the substrate is reducible by                 more complex pattern that is impossible to build with these
+                                                                                                             10–100× through increased flow and decreased channel dimen-                        methods is alternating red and green droplets. To construct this
+                                                                                                             sions. The use of a faster piezo stage will enable the print head                  array, we program the print file appropriately and print it. The
+                                                                                                             to move between 400-μm array positions at ∼20 Hz and address                       instrument sorts the droplets on demand in accordance with the
+                                                                                                             10,000 position arrays in ∼10 min.                                                 file, generating the desired alternating array (Fig. 2C). In this way,
+                                                                                                                Sorting on demand requires that the contents of each candi-                     changing the experiment performed by the instrument requires
+                                                                                                             date droplet be identifiable via in-flow fluorescence in the                       only rewriting the print file, rather than changing hardware, a
+                                                                                                             microfluidic sorter. Because most reagents of interest are not                     departure from conventional flowing droplet microfluidics.
+                                                                                                             fluorescent, we therefore include fluorescence barcodes in the                        Encapsulating reagents on the device using a double
+                                                                                                             droplets. For example, 100 different reagent solutions can be                      T-junction is simple and allows printing of two solutions. How-
+                                                                                                             labeled by mixing two dyes at 10 concentrations. Such combi-                       ever, this becomes impractical when many reagents must be
+                                                                                                             natorial labeling has been demonstrated using lanthanide                           printed because this would require many feed lines connected to
+                                                                                                             nanophosphors for over 1,000 unique spectral barcodes, in-                         the tiny ∼1-cm3 sorting device. A better approach is to emulsify
+                                                                                                             dicating that reagent labeling is not a meaningful limitation (12).                all solutions, combine them in a mixed emulsion, and reinject
+                                                                                                                To demonstrate PDM’s ability to construct intricate arrays, we                  this mixed emulsion ink through a single line. To illustrate this,
+                                                                                                             generate arrays of defined composition from two solutions of                       we generate a mixed emulsion of four droplet types, labeling
+                                                                                                             fluorescent dye, green (FITC) and red (TRITC) (Fig. 2). The dye                    them with unique combinations of FITC, TRITC, Cy5, and
+                                                                                                             solutions are injected via syringe pumps and encapsulated into                     Cascade Blue (CB) dyes. The detection scatter plot has four
+Downloaded from https://www.pnas.org by 23.174.104.44 on September 29, 2026 from IP address 23.174.104.44.
+
+
+
+
+                                                                                                             droplets in a double T-junction upstream of the sorter (Fig. 2A,                   clusters, one for each droplet type (Fig. 2D). We use these to
+                                                                                                             Inset). The device forms droplets of both solutions in an alter-                   define color gates and load a print file with a pattern that prints
+                                                                                                             nating sequence, which is used to print the desired combination                    four droplets of three different types to each position in an or-
+                                                                                                             via sorting on demand. The droplets are scanned for fluorescence                   ganized mixed color array (Fig. 2E).
+                                                                                                             using integrated fiber optics, appearing as two tight clusters on a                   Arrays like these illustrate the potential for using PDM to
+                                                                                                             red versus green scatter plot (Fig. 2A). These clusters define red or              design and execute totally independent reactions at each spot on
+
+
+
+                                                                                                               A                                                 B              C                              G
+                                                                                                                         0.03
+
+                                                                                                                                    TRITC
+                                                                                                             RFP [arb]
+
+
+
+
+                                                                                                                         0.02
+
+
+                                                                                                                                                   FITC
+                                                                                                                         0.01
+
+
+
+                                                                                                                           0
+                                                                                                                                0       0.03    0.06      0.09
+                                                                                                                                           FITC [arb]
+                                                                                                              D                                                  E              F
+                                                                                                                          0.2
+
+
+                                                                                                                         0.15
+                                                                                                             Cy5 [arb]
+
+
+
+
+                                                                                                                                    Alexa 647
+                                                                                                                          0.1
+
+
+                                                                                                                         0.05       Empty
+                                                                                                                                            FITC
+                                                                                                                                                   TRITC
+                                                                                                                           0
+                                                                                                                                0    0.025 0.05 0.075 0.1
+                                                                                                                                          RFP [arb]
+
+                                                                                                             Fig. 2. Fluorescent dye printing. (A) Flow cytometry data for print head using a dual drop maker to produce emulsions on chip. (B) A 100-position array printed
+                                                                                                             with four droplets of FITC at each position from the emulsion shown in A. (C) A 100-position array with alternating positions printed with four droplets of either
+                                                                                                             FITC or TRITC. (D) Flow cytometry data from a reinjected emulsion containing four dyed droplet types [empty, FITC, TRITC, and Cy5 (Alexa 647)] (E) A 100-position
+                                                                                                             array printed with alternating positions containing four droplets of FITC, TRITC, and Cy5. (F) Position well gradient array printed with eight droplets containing
+                                                                                                             combinations of FITC, Cy5, and empty droplets. (G) Construction of a binary image by printing FITC droplets to a 10,000-position array.
+
+
+                                                                                                             8730 | www.pnas.org/cgi/doi/10.1073/pnas.1704020114                                                                                                     Cole et al.
+                                                                                                             an array. Often, however, the objective will be to scan a parameter                          .1
+                                                                                                             space that depends on the relative concentrations of multiple re-
+                                                                                                                                                                                            A                                                B
+                                                                                                                                                                                                               Red Cells
+                                                                                                             agents. This can be accomplished by systematically varying combi-
+
+
+
+
+                                                                                                                                                                                            RFP [arb]
+                                                                                                             nations across the array (Fig. 2F). A major advantage of PDM over
+                                                                                                             flowing droplets is that grid locations relate the composition of                          0.05
+                                                                                                             every droplet in the printed array; the array is generated in a de-                                      Green Cells
+                                                                                                             terministic fashion using a print file that contains all information
+                                                                                                             about what was combined at each spot. Although in flowing droplet
+                                                                                                             microfluidics it is possible to generate varying concentrations of                           0
+                                                                                                                                                                                                           0               0.1         0.2
+                                                                                                             reagents using oscillating flows or random droplet merger (16, 17),                                     FITC [arb]
+                                                                                                             it is far more difficult to determine what was combined in each
+                                                                                                             droplet afterward because they are not neatly stored on an array.              C                                                D 1R 2R 3R 4R 5R
+                                                                                                                Another key advantage of PDM is the ability to perform ex-                                                                   1G
+                                                                                                             periments at high throughput. To demonstrate this, we use green                                                                 2G
+                                                                                                             droplets to print an image file to a 10,000-position array (Fig. 2G,
+                                                                                                             higher resolution in Fig. S3). The image is stitched from three                                                                 3G
+                                                                                                             separate printing runs that each populate a subregion of the total                                                              4G
+                                                                                                             array. The print rate for the array is 1.5 Hz, leading to an elapsed                                                            5G
+                                                                                                             printing time of ∼2 h for the entire array. This demonstrates that
+                                                                                                             the number of experiments that can be constructed on a single
+                                                                                                             substrate using PDM (104) is two orders of magnitude larger than
+                                                                                                             the typical scales used in well plate fluid handling (102).
+                                                                                                                                                                                            Fig. 3. Cell printing. (A) Flow cytometry data for an emulsion formed from a
+                                                                                                             On-Demand Printing of Single Cells and Complex Cell Combinations.              mix of calcein green- and calcein red-stained PC3 cells. (B) A 25-position array
+                                                                                                             Biological systems comprise populations of heterogeneous cells                 where every position is printed with alternating green- and red-stained single
+                                                                                                             that are important to the form and function of the system as a                 cells. (C) A 25-position array where every well is printed with both a single
+                                                                                                             whole. Although there are now good methods for high-                           green- and red-stained cell. (D) A 25-position array printed with one to five
+                                                                                                                                                                                            green-stained cells on the vertical axis and one to five red-stained cells on the
+                                                                                                             throughput analysis of single cells, fewer methods exist for con-
+                                                                                                                                                                                            horizontal axis.
+                                                                                                             structing and studying cell combinations. This would be impor-
+                                                                                                             tant, for example, for reconstituting cellular interactions in vitro
+                                                                                                             to study the effect of cellular heterogeneity on tissue function.              detect secreted proteins for biologic drug screens (19) or to purify,
+                                                                                                             Additionally, combinations of cells could be used for studying                 barcode, and sequence the transcriptomes of thousands of single cells
+Downloaded from https://www.pnas.org by 23.174.104.44 on September 29, 2026 from IP address 23.174.104.44.
+
+
+
+
+                                                                                                             tissue self-organization, immune–tumor interactions, or the ef-                (20). The encapsulation of combinations of discrete entities like cells
+                                                                                                             fects of tumor heterogeneity on drug response. Methods based                   and beads, however, is usually inefficient, yielding a large majority of
+                                                                                                             on random encapsulation in droplets or chambers do not allow                   improperly loaded droplets. These droplets waste cells and reagents
+                                                                                                             generation of defined cell combinations (18).                                  and can contaminate putatively single-cell data with data from
+                                                                                                                 PDM provides an elegant solution to generating any desired
+                                                                                                                                                                                            multiple cells that otherwise appear indistinguishable.
+                                                                                                             combination of cells, by deterministically and repeatedly printing
+                                                                                                                                                                                               PDM provides a robust way to deterministically generate any de-
+                                                                                                             single cells of different type to droplet arrays. To illustrate this, we use
+                                                                                                                                                                                            sired combination of cells and beads. The discrete entities are dyed to
+                                                                                                             the instrument to generate defined combinations of green (calcein
+                                                                                                                                                                                            make them distinguishable and sorted on demand as needed to print
+                                                                                                             green) and red (calcein red) stained PC3 prostate cancer cells. The
+                                                                                                                                                                                            the combinations, such as a red and green cell at every position (Fig.
+                                                                                                             cells are introduced into the printer as a mixed suspension and en-
+                                                                                                             capsulated into droplets randomly. The cell concentrations are set so          3C). Of 100 printed positions, we again find 98 contain exactly one
+                                                                                                             that most droplets are empty, but 5% contain a single red or green             cell of each type. Randomly loading a nanowell array with a sus-
+                                                                                                             cell. They are scanned for fluorescence immediately after generation,          pension containing an average of one cell of each type for every well
+                                                                                                             to determine if they contain a single cell, appearing as bright red or         would lead to 13.5% of the wells containing exactly one red and one
+                                                                                                             green droplets (Fig. 3A). Empty droplets appear as the dominant                green cell. Loading wells with two cell types at ≤0.1 cells per well
+                                                                                                                                                                                            limiting dilution leads to >99% of the wells containing undesired
+
+
+
+                                                                                                                                                                                                                                                                                ENGINEERING
+                                                                                                             feature on the scatterplot at low fluorescence values, whereas drop-
+                                                                                                             lets containing red and green cells appear double positive at the              contents. This example illustrates the compounded advantage of
+                                                                                                             upper right of the scatterplot. In addition to a single cell, each array       deterministic cell delivery in constructing multicellular experiments.
+                                                                                                             location is printed with three buffer droplets, to bring it to a final            Using PDM, arrays containing complicated combinations of cells
+                                                                                                             volume of ∼1 nL. To generate defined arrays of printed cells, we               are no more difficult to construct than single-cell arrays and use
+                                                                                                             program the instrument with an appropriate file, generating 100 po-            exactly the same hardware: the print file is simply updated to
+                                                                                                             sitions containing alternating single red and green cells, a subsection        specify the requisite printing instructions, and the printer runs
+                                                                                                             of which is shown in Fig. 3B. We confirm proper loading of the array           them. This enables experiments that depend on multiple cell types.
+                                                                                                             by imaging and find that 98 contain the correct contents. Close in-            To illustrate the ease with which PDM can accomplish this other-
+                                                                                                             spection reveals that positions missing cells have fabrication defects,        wise impossible feat, we print complex combinations of cells, in
+                                                                                                             an artifact of the laser etching method used to pattern electrodes, that       which the number of cells per position systematically increases
+                                                                                                             should be eliminated when more reliable lithographic wet etching               along an axis (Fig. 3D, higher resolution in Fig. S4). This demon-
+                                                                                                             methods are used. By comparison, randomly loading an array with a              strates that a large and reproducible variety of cellular consortia
+                                                                                                             suspension that contains an average of 0.5 red and 0.5 green cells per         may be produced from a single mixed cell suspension.
+                                                                                                             each array position should lead to 36.8% empty wells, 36.8% wells
+                                                                                                             with single cells, and 26.4% of wells with 2 or more cells. In practice,       Single-Cell Calcium Release Assay. Calcium signaling regulates di-
+                                                                                                             single cells are usually loaded into microscale reactors at ≤0.1 cells         verse cellular processes such as cell motility, muscle contraction,
+                                                                                                             per well limiting dilution, leading to >90% empty reactors.                    and gene transcription (21). Due to its diverse functionality, cellular
+                                                                                                                 In addition to the study of cell–cell interactions, numerous applica-      Ca2+ level is highly regulated, and it is maintained at low levels. The
+                                                                                                             tions require the deterministic loading of defined numbers of cells or         cellular Ca2+ level is regulated via cellular transmembrane channels
+                                                                                                             beads into droplets and wells, including new high throughput assays to         as well as Ca2+ storage organelles. Intracellular Ca2+ release is a
+
+                                                                                                             Cole et al.                                                                                                   PNAS | August 15, 2017 | vol. 114 | no. 33 | 8731
+                                                                                                             rapid event, and monitoring intracellular Ca2+ changes could pro-                 A                                     B
+                                                                                                             vide useful information regarding cellular response to a stimulus. To
+                                                                                                             emphasize the versatility and sensitivity of experiments constructed
+                                                                                                             using PDM, we used a fluorescence-based Ca2+ detection assay to
+
+
+
+
+                                                                                                                                                                                                                                       Brightness [arb]
+                                                                                                             demonstrate cellular response to stimuli, resulting in intracellular
+                                                                                                             Ca2+ concentration changes. Here we show a high-throughput
+                                                                                                             method for monitoring single cells in a time-sensitive assay.
+                                                                                                                The demonstration application combines several key abilities of                             0 mM KCl
+                                                                                                             PDM: the ability to construct nanoliter volumes with variable re-
+                                                                                                             agent conditions, the controlled delivery single cells to these vol-
+                                                                                                             umes, and the time-dependent observation of precisely constructed
+                                                                                                             microscale experiments. PC3 prostate cancer cells are used in the
+                                                                                                             experiments and are incubated with a green-fluorescing Ca2+ in-                                                                                     0     200
+                                                                                                             dicator dye. Intracellular calcium release is induced through the                                                                                  [KCl], mM
+                                                                                                             membrane depolarization caused by the titrated addition of potas-                              200 mM KCl
+                                                                                                             sium chloride (KCl). Bulk staining shows significant cell-to-cell                C
+                                                                                                             variation both in the presence and absence of a stimulus (200 mM
+                                                                                                             KCl) (Fig. 4A). Cells that were induced by 200 mM KCl show an
+                                                                                                             average brightness that is 225% greater than nonstimulated cells.
+                                                                                                             Using PDM, we can vary the stimulus and record single-cell re-
+                                                                                                             sponse with an arbitrary number of biological replicates. Single-cell
+                                                                                                             Ca2+ release experiments were constructed by printing each position
+                                                                                                             in a 5 × 20 array with 0–200 mM KCl, then returning to each po-
+                                                                                                             sition and adding a droplet with a single cell treated with the Ca2+
+                                                                                                             indicator dye. Because Ca2+ signals are transient, imaging is per-
+                                                                                                             formed in real time, lagging the single-cell addition by 10 s. Due to
+                                                                                                             the relatively dim signals from the Ca2+ indicator dye, auto-
+                                                                                                             fluorescence of the epoxy used to construct the wells is visible. Wells
+                                                                                                             that received higher concentrations of KCl are more likely to con-                             0        50       100                         150      200
+                                                                                                             tain a cell with a detectable Ca2+ signal, and the cells contained
+                                                                                                                                                                                              D                            [KCl], mM
+                                                                                                             within these wells are generally brighter. For wells titrated with 0, 50,
+                                                                                                             100, 150, and 200 mM KCl, there were 14, 12, 15, 19, and 19 wells
+Downloaded from https://www.pnas.org by 23.174.104.44 on September 29, 2026 from IP address 23.174.104.44.
+
+
+
+
+                                                                                                             with detectable cells, respectively. Comparing visible cells from
+                                                                                                                                                                                         Brightness [arb]
+
+
+
+
+                                                                                                             0 and 200 mM KCl single-cell experiments, the induced cells have an
+                                                                                                             average brightness that is 205% brighter than noninduced cells. The
+                                                                                                             COVs for 200 mM KCl induced bulk and single-cell experiments are
+                                                                                                             43% and 41%, respectively. The similarity in results between bulk
+                                                                                                             and single-cell assays demonstrate the ability of PDM to perform
+                                                                                                             biologically relevant, single-cell assays in miniaturized format.
+                                                                                                             Discussion
+                                                                                                             Arrayed Droplets Are Compatible with Most Measurement Modalities.                                   0        50      100    150                        200
+                                                                                                             A common limitation in flowing droplet microfluidics is that the                                                  [KCl], mM
+                                                                                                             approach is only compatible with assays that provide bright signals
+                                                                                                             and a high signal-to-noise ratio. Until now, this has restricted the        Fig. 4. Intracellular calcium release assay. (A) Assay results with and without
+                                                                                                             approach to fluorescence or uncommonly sensitive absorbance                 the addition of 200 mM KCl to induce Ca2+ release. (B) Box plots of bulk cell
+                                                                                                             assays, thus limiting the generality and usefulness of the technique.       assay data. Boxes represent first–third quartiles, and whiskers give 5–95%
+                                                                                                                                                                                         values. (C) Assembled GFP channel imaging data from 50 of 100 array po-
+                                                                                                             A critical advantage of PDM is that as we show, the static droplets
+                                                                                                                                                                                         sitions from single-cell experiments. (D) Box plots of single-cell assay data.
+                                                                                                             can be imaged and observed for long durations, which allows in-             Boxes represent first–third quartiles, and whiskers give 5–95% values.
+                                                                                                             tegration of weak signals into the detectable range. Imaging-based
+                                                                                                             methods for absorbance and chemiluminescence have been dem-
+                                                                                                             onstrated and should be readily applicable to printed droplets (22,         Arrayed Droplets Enable More Controlled and Intricate Screens. An
+                                                                                                             23). Similarly, optical spectrographic methods, like Raman spec-            area into which droplet microfluidics has made significant headway
+                                                                                                             troscopy, that are too weak to detect in flowing droplets, have been        is in the screening of enzymes via fluorescence-activated droplet
+                                                                                                             demonstrated using imaging and should adapt well to printed                 sorting (1). However, a limitation of this approach is that sorting
+                                                                                                             droplet arrays (24). More ambitiously, recent studies have per-             decisions must be made on an end-point measurement because
+                                                                                                             formed electrospray ionization mass spectrometry on flowing                 it is not possible to maintain droplets in registry as would be
+                                                                                                             droplets (25). The arrayed nature of printed droplets and ability to
+                                                                                                                                                                                         needed to perform time-dependent measurements. With PDM,
+                                                                                                             engineer the substrate to enable signal enhancement (26) provide
+                                                                                                             unique opportunities for implementing it in an intelligent and              time-dependent measurements are straightforward because each
+                                                                                                             useful way, especially in conjunction with laser ionization methods         droplet is positioned at a single spot and can be imaged over time.
+                                                                                                             like matrix-assisted laser desorption/ionization (MALDI), self-as-             An additional benefit of arraying droplets is that the overlay
+                                                                                                             sembled monolayers for matrix-assisted laser desorption/ionization          fluid can be engineered to optimize for the chemistry of the par-
+                                                                                                             (SAMDI), and nanostructure-initiator mass spectrometry (NIMS)               ticular screen. Because coalescence between arrayed droplets is
+                                                                                                             that are compatible with the high throughputs required of future            not possible, surfactants that are the primary source of micelle-
+                                                                                                             single-cell biology applications (26–28). The ability to use a broader      mediated leakage between droplets can be removed, reducing
+                                                                                                             number of measurement techniques common to the biological sci-              assay blur and enhancing measurement accuracy (29). Indeed,
+                                                                                                             ences should greatly broaden the generality of droplet microfluidics.       the oil can be replaced with another liquid or gaseous phase
+
+                                                                                                             8732 | www.pnas.org/cgi/doi/10.1073/pnas.1704020114                                                                                                      Cole et al.
+                                                                                                             altogether, if necessary, to contain molecules that are natively                                   that induce desired cell states, identifying combinations of microbes
+                                                                                                             soluble in fluorinated oil.                                                                        that grow under specific conditions or combinations of cells that
+                                                                                                                The spatial registration of droplets provides unique opportunities                              form functional tissue structures.
+                                                                                                             for maximizing the information and material recovered from a screen.
+                                                                                                             For example, because printing is deterministic and programmable, the                               Conclusion
+                                                                                                             starting composition of every droplet is known, allowing straightfor-                              We describe a kind of microfluidics, PDM, that combines the
+                                                                                                             ward relation of biochemical inputs to reaction outputs.                                           flexibility and programmability of microliter dispensing with the
+                                                                                                                                                                                                                scalability and single-cell sensitivity of flowing droplet micro-
+                                                                                                             Single-Cell Multiomics. We are just beginning the era of high-                                     fluidics. The core of this approach is a microfluidic sorter coupled
+                                                                                                             throughput single-cell analysis and its effect on our under-                                       to a motorized stage, used as a deterministic cell and droplet
+                                                                                                             standing of biology. However, the complexity of biology is almost                                  dispenser. In addition to allowing complex arrays of droplets and
+                                                                                                             incomprehensible: in addition to characterizing large numbers of
+                                                                                                                                                                                                                cells to be generated that are impossible by other means, PDM
+                                                                                                             single cells, each cell should be characterized as deeply as pos-
+                                                                                                                                                                                                                provides many other advantages, making it valuable for applications
+                                                                                                             sible, especially by combining many independent forms of single-
+                                                                                                             cell analysis. However, it is often challenging to integrate mul-                                  across subdisciplines of biology. Moreover, with the throughput
+                                                                                                             tiple analyses together, especially ones that are destructive.                                     increases that will result from easily implemented technical im-
+                                                                                                             Additionally, at the conclusion of a screen, it is often desirable to                              provements, the approach can generate arrays of high complexity
+                                                                                                             recover live cells that can be propagated and studied further or                                   quickly and cost-effectively. This will allow new kinds of analyses on
+                                                                                                             used to seed a new generation of cultures (30). With PDM, such                                     single cells and combinations of different cell types, integrating
+                                                                                                             single-cell multiomic measurements become feasible. Cells can                                      together multiple measurement modalities, both destructive and
+                                                                                                             grow to high densities in microfluidic droplets, and droplets can                                  nondestructive, while permitting live cell recovery.
+                                                                                                             be split and printed to independent positions on the substrate.
+                                                                                                             These subsamples provide multiple clonal colonies seeded from                                      Materials and Methods
+                                                                                                             single cells that can be subjected to different analyses, including                                Printing reagents are loaded into syringes, attached to the print head using
+                                                                                                             destructive ones. Even more, a pristine subsample can be pre-                                      small bore polyethylene tubing (PE-2; Scientific Commodities, Inc.), and
+                                                                                                             served, providing live sister cells for recovery at the screen’s                                   mounted on syringe pumps (New Era). The unsorted waste outlet of the print
+                                                                                                             conclusion. Such workflows would be valuable in synthetic bi-                                      head is coupled to a syringe pump running in reverse to ensure that roughly
+                                                                                                                                                                                                                equal amounts of carrier oil exit the print nozzle and the waste channel. Print
+                                                                                                             ology to evolve cells to produce molecules that can only be de-
+                                                                                                                                                                                                                heads are mounted on an XYZ micromanipulator, so that the print nozzle can
+                                                                                                             tected by destructive analyses, like mass spectrometry. Indeed,
+                                                                                                                                                                                                                be brought in close contact with the printing substrate mounted on an epi-
+                                                                                                             the majority of interesting molecules, including pharmaceuticals
+                                                                                                                                                                                                                fluorescence microscope (AE31; Motic). When the experiment is started,
+                                                                                                             and chemical building blocks, fall into this category.                                             droplet detection data are acquired by a field programmable gate array
+                                                                                                                                                                                                                (FPGA; National Instruments) and displayed using a custom Labview applica-
+Downloaded from https://www.pnas.org by 23.174.104.44 on September 29, 2026 from IP address 23.174.104.44.
+
+
+
+
+                                                                                                             Combinatorial Biology. Biology is a science of combinations: the
+                                                                                                                                                                                                                tion. The position of the print nozzle relative to nanowells can be viewed from
+                                                                                                             combinations of genes that give rise to a specific phenotype,                                      below through the transparent substrate using a 4× or 10× objective. The
+                                                                                                             chemical factors that induce differentiation into a specific state,                                relative position of the print nozzle to the printing substrate is achieved
+                                                                                                             and cells from which functional tissues and whole organisms                                        through the automated control of a mechanical stage (MS-2000; Applied Sci-
+                                                                                                             emerge. Hence, it is a major limitation that currently, we have few                                entific Instrumentation). Sorting gates can be set within the application to
+                                                                                                             methods for performing high-throughput combinatorial studies                                       trigger the FPGA to send a signal to the sorting electrode on the print head via
+                                                                                                             with cells. PDM allows this because it is possible to print arrays of                              a high-voltage amplifier (609E-6; Trek). Print runs are implemented by
+                                                                                                             droplets containing distinct, defined combinations of chemicals                                    uploading a print file, which give a sequential list of droplets to be delivered to
+                                                                                                             and cells. This should be valuable for screening chemical conditions                               each position on the substrate array.
+
+
+                                                                                                              1. Agresti JJ, et al. (2010) Ultrahigh-throughput screening in drop-based microfluidics           17. Brouzes E, et al. (2009) Droplet microfluidic technology for single-cell high-
+                                                                                                                 for directed evolution. Proc Natl Acad Sci USA 107:4004–4009.                                      throughput screening. Proc Natl Acad Sci USA 106:14195–14200.
+                                                                                                              2. Sarkar A, Kolitz S, Lauffenburger DA, Han J (2014) Microfluidic probe for single-cell          18. Gracz AD, et al. (2015) A high-throughput platform for stem cell niche co-cultures and
+                                                                                                                 analysis in adherent tissue culture. Nat Commun 5:3421.                                            downstream gene expression analysis. Nat Cell Biol 17:340–349.
+                                                                                                              3. Wang BL, et al. (2014) Microfluidic high-throughput culturing of single cells for selection    19. Konry T, Golberg A, Yarmush M (2013) Live single cell functional phenotyping in
+                                                                                                                 based on extracellular metabolite production or consumption. Nat Biotechnol 32:473–478.            droplet nano-liter reactors. Sci Rep 3:3179.
+
+
+
+
+                                                                                                                                                                                                                                                                                                             ENGINEERING
+                                                                                                              4. Kim H, et al. (2013) A microfluidic DNA library preparation platform for next-                 20. Klein AM, et al. (2015) Droplet barcoding for single-cell transcriptomics applied to
+                                                                                                                 generation sequencing. PLoS One 8:e68988.                                                          embryonic stem cells. Cell 161:1187–1201.
+                                                                                                              5. Ng AHC, Chamberlain MD, Situ H, Lee V, Wheeler AR (2015) Digital microfluidic im-              21. Berridge MJ, Bootman MD, Roderick HL (2003) Calcium signalling: Dynamics, ho-
+                                                                                                                 munocytochemistry in single cells. Nat Commun 6:1–12.                                              meostasis and remodelling. Nat Rev Mol Cell Biol 4:517–529.
+                                                                                                              6. Küster SK, Pabst M, Jefimovs K, Zenobi R, Dittrich PS (2014) High-resolution droplet-          22. Lee JY, et al. (2012) Absorption-based hyperspectral imaging and analysis of single
+                                                                                                                                                                                                                    erythrocytes. IEEE J Sel Top Quantum Electron 18:1130–1139.
+                                                                                                                 based fractionation of nano-LC separations onto microarrays for MALDI-MS analysis.
+                                                                                                                                                                                                                23. Li H, He Z (2009) Magnetic bead-based DNA hybridization assay with chem-
+                                                                                                                 Anal Chem 86:4848–4855.
+                                                                                                                                                                                                                    iluminescence and chemiluminescent imaging detection. Analyst (Lond) 134:800–804.
+                                                                                                              7. Wang J, et al. (2009) A chip-to-chip nanoliter microfluidic dispenser. Lab Chip 9:1831–1835.
+                                                                                                                                                                                                                24. Duncan MD, Reintjes J, Manuccia TJ (1985) Imaging biological compounds using the
+                                                                                                              8. Sciambi A, Abate ARAR (2015) Accurate microfluidic sorting of droplets at 30 kHz. Lab
+                                                                                                                                                                                                                    coherent anti-Stokes Raman scattering microscope. Opt Eng 24:242352.
+                                                                                                                 Chip 15:47–51.
+                                                                                                                                                                                                                25. Sun S, Slaney TR, Kennedy RT (2012) Label free screening of enzyme inhibitors at
+                                                                                                              9. Gu H, Duits MHG, Mugele F (2011) Droplets formation and merging in two-phase flow
+                                                                                                                                                                                                                    femtomole scale using segmented flow electrospray ionization mass spectrometry.
+                                                                                                                 microfluidics. Int J Mol Sci 12:2572–2597.                                                         Anal Chem 84:5794–5800.
+                                                                                                             10. Abate AR, Hung T, Mary P, Agresti JJ, Weitz DA (2010) High-throughput injection                26. Heinemann J, et al. (2017) On-chip integration of droplet microfluidics and nano-
+                                                                                                                 with microfluidics using picoinjectors. Proc Natl Acad Sci USA 107:19163–19166.                    structure-initiator mass spectrometry for enzyme screening. Lab Chip 17:323–331.
+                                                                                                             11. Agrawal S, et al. (2016) Utilizing low-volume aqueous acoustic transfer with the Echo          27. Amantonico A, Urban PL, Fagerer SR, Balabin RM, Zenobi R (2010) Single-cell MALDI-MS
+                                                                                                                 525 to enable miniaturization of qRT-PCR assay. J Lab Autom 21:57–63.                              as an analytical tool for studying intrapopulation metabolic heterogeneity of uni-
+                                                                                                             12. Nguyen HQ, et al. (2017) Programmable microfluidic synthesis of over one thousand                  cellular organisms. Anal Chem 82:7394–7400.
+                                                                                                                 uniquely identifiable spectral codes. Adv Opt Mater 5:1600548.                                 28. Patel K, Sherrill J, Mrksich M, Scholle MD (2015) Discovery of SIRT3 inhibitors using
+                                                                                                             13. Teh S-Y, Lin R, Hung L-H, Lee AP (2008) Droplet microfluidics. Lab Chip 8:198–220.                 SAMDI mass spectrometry. J Biomol Screen 20:842–848.
+                                                                                                             14. Seidel M, Gauglitz G (2003) Miniaturization and parallelization of fluorescence im-            29. Skhiri Y, et al. (2012) Dynamics of molecular transport by surfactants in emulsions.
+                                                                                                                 munoassays in nanotiter plates. TrAC Trends Anal Chem 22:385–394.                                  Soft Matter 8:10618–10627.
+                                                                                                             15. Du W, Li L, Nichols KP, Ismagilov RF (2009) SlipChip. Lab Chip 9:2286–2292.                    30. Nyyssönen M, et al. (2013) Coupled high-throughput functional screening and next
+                                                                                                             16. Ochs CJ, Abate AR (2015) Rapid modulation of droplet composition with pincer mi-                   generation sequencing for identification of plant polymer decomposing enzymes in
+                                                                                                                 crovalves. Lab Chip 15:52–56.                                                                      metagenomic libraries. Front Microbiol 4:282.
+
+
+
+
+                                                                                                             Cole et al.                                                                                                                  PNAS | August 15, 2017 | vol. 114 | no. 33 | 8733
+

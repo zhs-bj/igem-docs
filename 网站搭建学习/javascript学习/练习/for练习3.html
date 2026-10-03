@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 获取用户输入的大于1的整数（不考虑输错）
+        // 检查是否质数
+        let num = + prompt("请输入一个大于1的整数：");
+        // 获取所有可能整除num的数
+        for(let i = 2; i < num; i++){
+            if(num % i === 0){
+                alert(num + "不是质数");
+                break;
+            }
+        }
+        // 如果没有找到因子，则是质数
+        alert(num + "是质数");
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "Channels": [
+    {
+      "Name": "BF",
+      "DisplayMode": 3,
+      "HistogramMax": -1,
+      "Max": 1539,
+      "Gamma": 1,
+      "Min": 499,
+      "Color": -1
+    },
+    {
+      "Name": "FITC",
+      "DisplayMode": 3,
+      "HistogramMax": -1,
+      "Max": 1330,
+      "Gamma": 1,
+      "Min": 26,
+      "Color": -16711936
+    }
+  ],
+  "Comments": {"Summary": ""}
+}

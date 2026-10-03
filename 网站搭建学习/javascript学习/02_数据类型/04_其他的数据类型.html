@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>其他的数据类型</title>
+    <script>
+        /* 
+            布尔值(boolean)
+                - 只有两个值：true和false
+                - 用于表示逻辑上的真和假
+                - 使用typeof -> boolean
+            
+            空值(null)
+                - 表示没有值
+                - 是一个特殊的值，表示空对象引用
+                - 使用typeof -> object
+                - 使用typeof无法检查空值，可以使用===来检查
+
+            未定义undefined
+                - 表示变量未定义，只是声明了而没有赋值
+                - 使用typeof -> undefined
+
+            符号（symbol）
+                - 用于创建唯一的标识符
+                - 每个Symbol都是唯一的，即使它们有相同的描述
+                - 使用typeof -> symbol
+
+            JS中原始值一共有七种：
+                - 数值(number)
+                - 大整数(bigint)
+                - 字符串(string)
+                - 布尔值(boolean)
+                - 空值(null)
+                - 未定义(undefined)
+                - 符号(symbol)
+            一旦创建了一个原始值，就不能修改它的内容了，如果需要修改，就需要创建一个新的值
+        */
+
+        let c = Symbol();
+        console.log(c); //Symbol()
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

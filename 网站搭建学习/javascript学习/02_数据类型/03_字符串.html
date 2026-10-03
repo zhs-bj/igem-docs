@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>字符串</title>
+    <script>
+        /* 
+            字符串
+                - 单引号或双引号
+                - 转义字符 \ 
+                    - \n 换行
+                    - \t 制表符
+                    - \" 双引号
+                    - \' 单引号
+                    - \\ 反斜杠
+            
+                - 模板字符串
+                    - 用反引号``包裹起来的字符串
+                    - 可以换行
+                    - 可以在字符串中嵌入变量、表达式，使用${}包裹表达式
+
+                - 使用typeof -> string
+
+        */
+
+        let a = "这是一个\"字符串\"";
+        a = "今天天\
+        气很好，我们去公园玩吧";
+
+        let name = "小明";
+        let str = `你好，${name}！`;
+
+        console.log(a); //这是一个"字符串"
+        console.log(str); //你好，小明！
+        console.log(`a=${a}`); 
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

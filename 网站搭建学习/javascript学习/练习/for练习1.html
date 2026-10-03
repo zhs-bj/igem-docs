@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 求100以内所有3的倍数（个数和总和）
+        // 100以内所有的数
+        let count = 0; // 3的倍数的个数
+        let sum = 0; // 3的倍数的总和
+        for(let i = 1; i <= 100; i++){ //或i=3;i<=100;i+=3
+            // 获取3的倍数
+            if(i % 3 === 0){
+                // console.log(i);
+                count++;
+                sum += i;
+            }
+        }
+        console.log("个数：" + count);
+        console.log("总和：" + sum);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

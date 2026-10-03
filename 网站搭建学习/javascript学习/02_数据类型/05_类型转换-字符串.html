@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>类型转换-字符串</title>
+    <script>
+        /* 
+            类型转换值将一种数据类型转换为其他类型
+            将其他类型转换为：字符串、数值、布尔值
+            
+            转换为字符串
+                1. 使用String()函数或toString()方法
+                2. 由于null和undefined没有toString()方法，所以只能使用String()函数来转换
+        */
+
+        let a = 10;
+        a = true;
+        a = 11n;
+
+        console.log(typeof a,a); // "bigint"
+
+        a = a.toString();// "11"
+
+        a = String(a); // "11"
+        
+        console.log(typeof a,a); // "string"
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

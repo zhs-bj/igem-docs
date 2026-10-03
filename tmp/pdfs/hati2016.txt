@@ -1,0 +1,726 @@
+RSC Advances
+                                                                                                                       Published on 05 December 2016
+    PAPER                                                                                                                      Licence and permissions
+
+
+                                               Microarrays for the study of compartmentalized
+                                               microorganisms in alginate microbeads and
+Cite this: RSC Adv., 2016, 6, 114830
+                                               (W/O/W) double emulsions†
+                                               Armend G. Håti,‡*a Nina Bjørk Arnﬁnnsdottir,§a Camilla Østevold,a Marit Sletmoen,b
+                                               Gianluca Etienne,c Esther Amstadc and Bjørn T. Stokkea
+
+                                               Understanding of cells has mainly been achieved through analysis of average properties of large cellular
+                                               populations. The increased awareness of cellular heterogeneity in various biological systems, spans from
+                                               single bacterial cells to human tissue calls for alternative strategies. The need to understand cellular
+                                               heterogeneity has motivated the development of instrumentation, protocols, and methods for analyzing
+                                               single cells. In this paper we demonstrate how microorganisms encapsulated in micron sized alginate
+                                               microbeads with droplet based microﬂuidics can be immobilized on microarrays on glass surfaces by
+Received 26th September 2016
+Accepted 4th December 2016
+                                               virtue of micro contact printing. The microarray presentation opens for eﬃcient microscopic inspection
+                                               of high numbers of single cells as well as colony picking by selective microbead aspiration as
+DOI: 10.1039/c6ra23945e
+                                               demonstrated herein. We also present a double emulsion (W/O/W) micro-array arrangement strategy for
+www.rsc.org/advances                           the investigation of swimming microorganisms with a focus on the widely studied P. putida.
+
+
+                                                                                                Diﬀerent strategies have been reported to obtain 2D micro-
+Introduction                                                                                 arrays of bacterial cells on at surfaces. Examples of this
+Isogenic microbial populations oen exhibit signicant vari-                                 include the preparation of structured substrates that capture
+ability in gene expression at the single cell level.1,2 Standard                             bacteria in physical structures,12,13 selective adhesion of bacteria
+methods for the investigation of microbial populations are still                             onto regions functionalized with chemicals that promote
+dominated by bulk measurements, which provide data related                                   bacterial adhesion7,8,14 and direct deposition of the bacteria in
+to the average properties of the population. The awareness of                                a predened pattern by either micro contact printing15,16 or
+the limitations of these approaches, including lack of ability to                            droplet deposition.17–19 The 2D microarray approach based on
+clearly resolve statistically rare events and phenotypic variation                           selective adhesion of single or only a few bacteria on each
+within microbial populations, has motivated development of                                   functionalized surface spot has some inherent challenges. One
+new strategies. Recent progress aim at cultivation and analysis                              of the main hurdles of this method is the need for chemical
+at the single cell level.3–6 Other methods also include the posi-                            patterns with features in the same size range as the microor-
+tioning of single cells in 2D microarrays thus enabling tracking                             ganisms, which requires equipment allowing deposition of
+of the growth and expression level of individual cells.7–9 The                               molecules with nano- and micrometer precision (e.g. photo- or
+microarray approach enables easier screening including toxicity                              electron beam lithography and/or etching). Additionally, the
+testing10 and identication of persister cells in bacterial                                  immobilization of microorganisms is based on their specic
+colonies.11                                                                                  interaction within the patterned domain as governed by the
+                                                                                             chemical properties of the imprinted and inert material as well
+                                                                                             as the surface chemistry of the microorganism. The specic
+a
+                                                                                             surface chemistry of the microorganisms is thus mechanistic in
+ Biophysics and Medical Technology, Dept. of Physics, NTNU, Norwegian University of
+                                                                                             successful application of the microarray and limits the trans-
+Science and Technology, NO-7491 Trondheim, Norway. E-mail: armend.hati@ep.ch
+b
+ Dept. of Biotechnology, NTNU, Norwegian University of Science and Technology, NO-
+                                                                                             ferability of a particular adhesive compound on the array to
+7491 Trondheim, Norway                                                                       a diﬀerent organism. This calls for tailoring the selection of the
+c
+  So Materials Laboratory (SMaL), Institute of Materials, École Polytechnique Fédérale   adhesive component, and thus limits the versatility of these
+de Lausanne, 1015 Lausanne, Switzerland                                                      microarrays. Moreover, the surface immobilization procedure
+† Electronic supplementary           information      (ESI)    available.    See    DOI:     and the choice of adhesive chemicals in the patterns may aﬀect
+10.1039/c6ra23945e
+                                                                                             the microorganism (e.g. viability).20 Challenges may arise in
+‡ Current address: So Materials Laboratory (SMaL), Institute of Materials, École
+                                                                                             colony formation studies as the increasing number of daughter
+polytechnique fédérale de Lausanne, 1015 Lausanne, Switzerland.
+§ Current address: Dept. of Cancer Research and Molecular Medicine, NTNU,
+                                                                                             cells will gradually either cover the entire microarray surface,
+Norwegian University of Science and Technology, NO-7491 Trondheim, Norway.
+
+
+
+114830 | RSC Adv., 2016, 6, 114830–114842                                                                        This journal is © The Royal Society of Chemistry 2016
+Paper                                                                                                                           RSC Advances
+
+
+or release into solution and thereby render the analysis                     In the last section of the paper we demonstrate an alternative
+challenging.                                                             approach for the study of compartmentalized microorganisms;
+    Here, we present two array platforms for small (50–100 mm)           the arrangement of P. putida-laden double emulsions (W/O/W)
+cell-containing 3D compartments prepared by droplet-based                with uorinated oil shells (Fig. 1b). Whereas the microorgan-
+microuidics. Both strategies allows for culturing of a variety          isms immobilized in alginate beads have restricted mobility due
+of microorganisms, but diﬀer in the microenvironments expe-              to the polymer network, the emulsion droplets allow for unre-
+rienced by the encapsulated cells. Droplet-based microuidics            stricted mobility of the microorganisms within the volume
+has been widely applied to produce monodisperse emulsions of             dened by the size of the droplet core. Unlike the alginate
+precursor polymer solutions, a process that also can be used to          microbead strategy, this approach thus opens for the investiga-
+encapsulate cells and subsequent crosslinking of the precursor           tion of interactions between swimming microorganisms. Double
+polymers to form spherical microbeads.21–23 The porous 3D                emulsions with uorinated oil shells have recently gained much
+hydrogel structure represents natural niches for the microor-            attention for the compartmentalization of cells as the uori-
+ganism and may be applied to support investigation of cellular           nated oil shell enables transport of small molecules across and
+response to a variety of stimuli and environmental conditions at         have demonstrated high oxygen transport.30,31 The presented
+the single cell level. For example, encapsulated cells may be            strategy will potentially enable investigation of important single-
+exposed to drugs and antibiotics for screening through the               bacterial events, such as plasmid transfer via conjugation, which
+hydrogel matrix as these structures allow for diﬀusion of small          is of paramount importance as we nd ourselves in a time with
+molecules through the polymeric network. Diﬀerent polymers,              a growing issue of spread of antibiotic resistance in bacteria.32,33
+both synthetic and natural, have been used to prepare gels for
+cell entrapment or encapsulation.24,25 Alginate, a linear poly-          Results and discussion
+saccharide consisting of b-D-mannuronic (M) and a-L-guluronic
+(G) acid residues stands out in terms of the polymers biocom-            2D-arrangement of microorganisms
+patible nature, in addition to allowing gelation under relatively        Three widely explored microorganisms; the bacterium P. putida
+mild conditions to from hydrogels.23,26                                  K2440, the cyanobacterium Synechocystis sp. PCC 6803 and the
+    Several approaches have shown good control of microbead              algae Chlamydomonas reinhardtii CC-4532 were investigated and
+organization including optically induced dielectrophoresis,27            were all successfully immobilized onto pre-dened 50 mm
+nanoplotters to pattern precursor solution of alginate followed          square shaped PEI coated spots on PEGylated glass surfaces
+by subsequent gelation10 and microuidics supported organi-              (Fig. 2). The number of bacteria anchored per spot varied
+zation of alginate beads in microchannels.28                             among the diﬀerent microorganisms with patterning eﬃcien-
+    The current paper describes alternative strategies for               cies of 25.0  6.8, 274.2  34.6 and 56.0  17.8 cells per spot for
+a combined use of microcontact printing (mCP) and micro-                 Chlamydomonas, P. putida and Synechocystis, respectively (ESI
+uidics for the positioning of cell-laden gel beads or emulsion          Fig. 2a†). Microorganisms immobilized onto surfaces allow
+droplets in microarrays. These combined approaches both open             single cell studies under controlled environmental conditions.
+for characterization of the properties of a high number of single        Characterization at the single cell level of microorganisms
+cells over prolonged periods of time. In the rst part of the            immobilized by this strategy can be conducted by image anal-
+paper we extend a previously demonstrated method for cell                ysis soware capable of recognizing and temporal monitoring
+encapsulation in micron sized alginate hydrogels using droplet-          of single bacteria in larger colonies or by optimization of the
+based microuidics to be anchored to polyethylene imine (PEI)            pattered features in order to facilitate arrays of single bacteria. If
+functionalized patterns using mCP (Fig. 1a). This approach is in         incorporating the surfaces into a microuidic cultivation
+the paper compared to the previously proposed direct immo-               system, fresh medium can be continuously added without
+bilization of cells onto solid supports.8,13,14 Unlike the direct cell   removing the cells. This is an important advantage compared to
+immobilization approach, the immobilization of cell laden gel            the agar pads traditionally used in studies of colony formation.
+beads does not require specic cell surface properties. The              However, despite the successful immobilization of the micro-
+anchoring of the microbeads does not depend on the properties            organisms directly onto the PEI patterns, immobilization via
+of the microorganism trapped in the gel and relies solely on the         this route is limited in terms of variable attachment density. For
+interaction between alginate in the microbead and PEI as these           single cell arrays there is also an added technical challenge in
+polymers are oppositely charged. The focus is on the develop-            fabricating patterns with features on the scale of only a few mm.
+ment of the technical procedure, including proof-of-principle            In addition, it has been shown that nonadherent cell types,
+using selected microorganism. Realizing this platform opens              including cell lines adapted for industrial fermentation in
+new possibilities for studies of single cells contained in a 3D          suspension, present unique challenges for microuidic analysis
+matrix over prolonged periods of time in a systematic and                due to the required immobilization during medium exchange.5
+straightforward manner. Encapsulated and micro-organized                 Furthermore, immobilization of microorgansims on 2D
+bacteria may serve as a protocol that enables investigation of           microarray does not allow for extensive studies of microor-
+spatial heterogeneity in bacterial biolms with possibility of           ganism proliferation as the microorganisms that do not stick
+integrating the platform with chemical-concentration gradients           rmly together are prone to escape the patterns upon colony
+to evaluate bacterial adaptation to various local chemical envi-         expansion. This ultimately hampers reliable studies of cell
+ronment29 given the permeability of the alginate hydrogels.              growth over many generations and is a signicant drawback
+
+
+This journal is © The Royal Society of Chemistry 2016                                                 RSC Adv., 2016, 6, 114830–114842 | 114831
+RSC Advances                                                                                                                             Paper
+
+
+
+
+Fig. 1 A schematic of the work-ﬂow presented in this paper. (a) Microorganism-laden alginate microbeads were arranged onto PEI patterned
+microarrays by virtue of droplet based microﬂuidics and micro contact printing. (b) Double emulsions (W/O/W) were also investigated as
+compartments for P. putida and were arranged in microarrays within a 3D PDMS microarray chamber device.
+
+
+since growth is recognized as one of the most important                microorganism and has previously been shown to have cyto-
+performance indicators in biotechnological production                  toxic eﬀects on broblasts and osteoblasts,34 even though the
+processes.4 Furthermore, PEI is potentially detrimental to the         molecule is applied to mediated DNA transfection.35
+
+
+
+
+Fig. 2 Optical micrographs of bacteria and algae immobilized on square shaped spots of PEI deposited using mCP on PEGylated glass surfaces;
+(a) P. putida KT2440, (b) Synechocystis sp. PCC 6803 and (c) Chlamydomonas reinhardtii CC-4532.
+
+
+
+114832 | RSC Adv., 2016, 6, 114830–114842                                                  This journal is © The Royal Society of Chemistry 2016
+Paper                                                                                                                       RSC Advances
+
+
+3D-arranged microorganism-laden alginate beads
+In order to overcome the inherent limitations of 2D immobili-
+zation of microorganisms on PEI micro patterns we explored
+microuidics aided encapsulation of the microorganisms in
+biocompatible alginate microbeads. Fig. 3 presents the micro-
+uidic based procedure used for encapsulation of microor-
+ganism in alginate beads. The device supports production of
+monodisperse droplets consisting of precursor alginate solu-
+tions and microorganisms that are gelled down-stream towards
+the outlet of the microuidic device. The aqueous alginate
+polymers are ionically crosslinked exploiting a competitive ion
+exchange crosslinking (CLEX) mechanism for internal gelation
+of the alginate under mild conditions and at physiological pH
+(pH ¼ 6.7).36,37 In short, two aqueous alginate precursor solu-
+tions; one containing CaEDTA and the other containing
+ZnEDDA meet in a microuidic channel prior to droplet-
+breakup (Fig. 3a), whereby mixing of the two solutions facili-
+tates binding of Zn2+ to EDTA, rendering Ca2+ free to crosslink
+alginate to form a hydrogel. The gelation method is carried out
+under constant pH and temperature and excellent cell viability
+has previously been demonstrated with this method.36,37 The
+population of microbeads obtained using this approach was
+nearly monodisperse (Fig. 3b) with an estimated diameter of
+53.2  1.0 mm (Fig. 3c). The image in Fig. 3c depicts encapsu-
+lated Synechocystis sp. and such images were analysed to
+calculate the average bead diameter.
+   The preparation of alginate hydrogels in the ow-focusing
+microuidic device did not yield gelation in the stagnation
+point in the microuidic channels, even aer 12 hours of
+continuous microbead synthesis in the same device. The
+density of microorganisms contained in the alginate gel is
+determined by the concentration of the cells in the alginate
+solutions, and the number of microorganisms in each bead has
+been shown to follow a Poisson distribution (ESI Fig. 2b†).
+Adjusting cell concentration during microbead synthesis in the
+                                                                    Fig. 3 A droplet-based microﬂuidic device was utilized for the facile
+device to optimize the yield of beads with one cell should follow
+                                                                    encapsulation of microorganisms and subsequent gelation to form
+the guidelines as outlined.38 Encapsulation of only single          cell-laden alginate microbeads. (a) Micrograph of the droplet based
+microorganisms in each bead therefore require alternative           microﬂuidic device in the region at which droplet breakup occurs due
+approaches.39                                                       to the incoming ﬂuorinated oil containing ﬂuorosurfactant. Two
+   The alginate microbeads adhered readily to the PEI spotted       aqueous precursor alginate ﬂows are necessary to allow for gelling of
+                                                                    the droplets using a gelling method that relies on an ionic exchange
+areas with only a few vacancies upon addition of
+                                                                    mechanism recently developed by our group. (b) Micrograph of
+microorganism-laden beads. The approach thus provides               collected alginate hydrogels in TAP medium, in this case loaded with
+a simple and eﬃcient route for anchoring of alginate                Synechocystis sp. PCC 6803. (c) Experimentally determined size
+microbeads loaded with microorganisms on the PEI patterns           distribution of the alginate hydrogels (histogram) and ﬁt of Gaussian to
+(Fig. 4) and is not dependent on the specic adhesion capacity      estimate mean diameter. The diameter of the individual beads was
+                                                                    determined using image analysis carried out using MATLAB
+of the adhering chemical pattern and the microorganism. The
+                                                                    (MathWorks®) of micrographs as the one in (b).
+nature of interaction forces between the alginate gel beads and
+PEI spots can be expected to have similar molecular mecha-
+nisms as those involved in the polyelectrolyte multilayer
+                                                                       Due to the relatively long doubling time of the Chlamydo-
+formation and complexation where increased entropy associ-
+                                                                    monas and Synechocystis the microarrays of alginate microbeads
+ated with counterion release in the counterion exchange
+                                                                    containing these microorganisms where imaged at 24 hour
+process is a major contribution.40,41 The encapsulated micro-
+                                                                    intervals and kept at constant illumination and with slight
+organisms displayed high viability and proliferation at doubling
+                                                                    agitation between imaging to ensure optimal culturing condi-
+times similar to when free in appropriate medium under ideal
+                                                                    tions. The uorescence from the microorganisms is due to the
+light and temperature conditions (24 hours for Chlamydomo-
+                                                                    photosynthetic properties and served as an indication of cell
+nas and Synechocystis42,43 and 1 hour for P. putida44).
+                                                                    viability during colony growth of the microorganisms within the
+
+
+This journal is © The Royal Society of Chemistry 2016                                             RSC Adv., 2016, 6, 114830–114842 | 114833
+RSC Advances                                                                                                                              Paper
+
+
+
+
+Fig. 4 Micrograph time series of 3  3 alginate microgels immobilized on PEI patterns. The microgels are loaded with Chlamydomonas
+reinhardtii CC-4532 (top row), Synechocystis sp. PCC 6803 (middle row) and P. putida KT2440 (bottom row) and covered in TAP, BG11 and 10%
+(v/v) LB in TAP growth medium respectively to maintain growth of the encapsulated microorganisms. The microarrays of encapsulated
+microorganisms where followed over time to monitor the growth of the cells inside the microgels. All images are merged images of bright ﬁeld
+image and ﬂuorescent signal (ﬂuorescent signal from chlorophyll in Synechosystis and Chlamydomonas, and from induced GFP via addition of
+arabinose in P. putida KT2440) captured with a Leica SP5.
+
+
+
+microbeads. We have previously demonstrated encapsulation of              The P. putida KT2440 investigated in this study was trans-
+Chlamydomonas and Synechocystis for up to 2 weeks in CLEX              fected with coding for Green Fluorescent Protein (GFP) induced
+based alginate hydrogels.37 As in our previous study, the              by addition of arabinose.45 Medium with arabinose (50 mM) was
+microorganisms eventually escape the microbead connement              added to the microbead encapsulated P. putida KT2440 aer
+enabling motility and subsequent proliferation in the                  immobilization onto the PEI patterns. Imaging of the micro-
+surrounding medium. Evidence of such an escape is shown in             array every four hours allowed following P. putida colony
+Fig. 4 where the Chlamydomonas colony indicated by a red arrow         growth. The emission of uorescence from the immobilized
+grew beyond the microbead connement.                                  bacteria was apparent and increased aer addition of arabinose
+
+
+
+114834 | RSC Adv., 2016, 6, 114830–114842                                                   This journal is © The Royal Society of Chemistry 2016
+Paper                                                                                                                       RSC Advances
+
+
+as a result of GFP production (Fig. 4). The emission of uores-
+cent light reects the expression of GFP, and thus proves eﬃ-
+cient delivery of arabinose to the bacteria through the porous
+alginate hydrogel network. Although diﬀusion of macromole-
+cules in hydrogels in general can be aﬀected by the network
+mesh size,46 this facet appears not to represent a signicant rate
+limiting process in the present case since we observe uores-
+cence due to GFP production in the bacteria shortly aer
+addition of the initiator. This underlines the versatility of
+porous hydrogels as 3D connements for microorganisms since
+small molecules, e.g. drug molecules or antibiotics, are able to
+diﬀuse through the gel network.25 Furthermore, a 3D-projection
+of a P. putida colony within the microbeads displays the 3D
+nature of the colony growth in contrast to the growth of bacteria
+on 2D surfaces such as cell asks or PEI patterns (Fig. 5, ESI
+Video 1†). As previously shown4 all 3D and 2D systems share the
+diﬃculty of reliable identication and tracking of individual
+cells, especially in densely packed microcolonies. These chal-
+lenges can to some extent be overcome by sophisticated image
+recognition soware.47
+
+
+Aspiration and re-suspension of selected encapsulated
+bacteria
+The arrays of cell-loaded microbeads presented here could also
+be envisioned as a screening platform for simple detection and
+isolation of cells of special interest based on expression of
+uorescent signals. To demonstrate this, we encapsulated
+a mixture of two strains of P. putida KT2440; one carrying the
+pSB-B1 plasmid and one carrying the pHH100-GFP plasmid.
+The bacteria carrying the pSB-B1 plasmid could thus easily be
+identied by their expression of GFP aer addition of arabinose
+to the culture medium (Fig. 6a). A micromanipulator was              Fig. 5 Top: Image of P. putida encapsulated in an alginate microgel
+utilized to position a micropipette for capturing and trans-         immobilized on a PEI pattern (white box in Fig. 4). The image shows the
+ferring a single microbead with a particular uorescent bacte-       expression of GFP (green) in the bacteria as a result of the added
+rium (Fig. 6b). This microbead was subsequently placed in            inducer reﬂecting ability of the arabinose to diﬀuse through the algi-
+                                                                     nate hydrogel. The image is a merged image of bright ﬁeld and ﬂuo-
+culture medium and incubated overnight resulting in a growth         rescent channels. Bottom: A 3D projection of a z-stack of images of
+of bacteria that expressed GFP upon induction with arabinose         the ﬂuorescence signal from GFP expressed by the bacteria. The
+(Fig. 6c). We thus demonstrated that selective capturing and         image shows the 3D structure of the bacterial colony inside the bead.
+relocation of single microbeads based on uorescence from            Imaged with a Leica SP5.
+encapsulated cells for further investigation is possible. The
+proposed encapsulation, micro-organization and subsequent
+aspiration approach may be implemented to further investigate        (6) if, by sorting before anchoring, the beads contain single
+phenotypic diﬀerentiation such as bacterial persistence.48           microorganisms, this can serve as a platform for identifying
+   Encapsulation of microorganisms in alginate microbeads            single cells of interest before the removal of the microbead and
+and subsequent organization of these onto microarray patterns        further investigations of the microorganism. For instance,
+supports combining 3D culturing with microscopy based array          a population of cells who all are the descendants of the same
+inspection and microscopy guided colony picking. This strategy       mother cell can be obtained by incubation of the microbead.
+is attractive due to the following facets: (1) anchoring of
+encapsulated microcolonies is dependent on hydrogel-micro
+pattern interactions and thus circumvents the need for selec-        3D-arranged P. putida-laden double emulsions
+tion of microorganism specic adhesive chemistry; (2) there is       Constraining mobility of swimming microorganisms in 3D
+no direct contact between the microorganism and adhesive             alginate microbeads, such as the P. putida and the Chlamydo-
+chemical thus reducing potential adverse eﬀects associated           monas studied herein will drastically lower the chances of direct
+with its direct contact; (3) the microbeads act as a connement      cell–cell interactions since the microorganisms will be at arbi-
+for colony growth; (4) free swimming daughter cells can be           trary locations within the single emulsion at the point of gela-
+removed; (5) individual microbeads can be manipulated; and           tion. Water-in-oil single emulsions alone have several
+
+
+This journal is © The Royal Society of Chemistry 2016                                             RSC Adv., 2016, 6, 114830–114842 | 114835
+RSC Advances                                                                                                                              Paper
+
+
+
+
+Fig. 6  (a) Micrograph of 3  3 P. putida loaded alginate microbeads, similar to the one displayed in Fig. 4. 20% of the P. putida population
+contained the pSB-B1 plasmid and produced GFP upon addition of 50 mM arabinose. (b) A glass capillary mounted on a micro manipulator was
+utilized to selectively collect one microbead containing P. putida with the pSB-B1 plasmid as evident from the ﬂuorescence. (c) The collected
+microbead-encapsulated bacteria were re-suspended in LB medium over-night and imaged after 24 h. One hour prior to imaging, the
+production of GFP by the pSB-B1 plasmid was induced by addition of arabinose (50 mM) in the culture medium. The image is a merged image of
+bright ﬁeld and ﬂuorescent channels.
+
+
+
+limitations that restrict their application as microcapsules for        Injection of P. putida-laden double emulsions in the microarray
+living materials. The oil carrier uid does not allow continuous        chamber device was straightforward (ESI Fig. 1†) and no surface
+supply of nutrient or inducer molecules, and is incompatible            treatment of this device was needed. The microarray consists of
+with aqueous phase-based analysis such as ow cytometry,30,49,50        an overlaid microchannel (80 mm tall) on arrays of 90 mm  90
+for example. Therefore, double emulsions (W/O/W) with uo-              mm  80 mm wells (xyz) and the larger density of the uorinated
+rinated oil shells (HFE7500, 3M®) were investigated as                  oil shell (1614 kg m3 at 25  C) compared to the surrounding
+compartments for P. putida. Double emulsions are preferred              medium enabled sedimentation of one double emulsion per
+over single emulsions, particularly due to demonstrated trans-          microwell. Aer sedimentation and systematic arrangement of
+port of small molecules both in and out of the capsule via the          the P. putida-laden double emulsions, an LB-containing
+semi-permeable oil layer.30 Fluorinated oil also enable transport       aqueous phase with 10% (w/v) PVA and 0.5 mM m-toluic acid
+of oxygen to maintain a healthy environment for the                     was used to ush out free double emulsions and initiate GFP
+microorganisms.51                                                       production in the encapsulated P. putida. GFP production was
+    A recently proposed droplet-based microuidic device was            indeed detected based on uorescent signal from the bacteria
+utilized for the one-step facile production of double emulsions         (Fig. 8), which conrms the transport of m-toluic acid across the
+(Fig. 7a).52 The 3D geometries allow for straightforward hydro-         uorinated oil shell. The systematically arranged double
+philic and uorophilic surface treatment, which is a prerequi-          emulsions with encapsulated P. putida were simple to locate
+site for eﬀective production of double emulsions in microuidic         and monitor over longer time spans with a confocal microscope
+devices.53,54 P. putida KT2440 carrying the pHH100-GFP plasmid          and swimming P. putida inside the double emulsion cores were
+were successfully encapsulated in the double emulsion cores             indeed observed (ESI Video 2†). Double emulsion encapsulated
+(Fig. 7b), which consisted of low concentration of alginate             P. putida displayed high viability and proliferation as can be
+(0.15% w/v) in LB-growth medium. The addition of alginate was           seen in the time-series micrographs in Fig. 8. Aer 4 hours,
+necessary to increase the viscosity of the inner aqueous phase          some of the double emulsions burst (red arrows, Fig. 8), which
+and allow for a steady co-ow between this uid and the uo-            is presumably attributed to minor diﬀerences in the osmotic
+rinated oil with 1% (w/v) uorinated surfactant (Fig. 7a). The          pressure between the inner and outer aqueous phase.
+osmotic pressure between the inner and outer aqueous phase                  Finally, we demonstrate the use of CLEX to gel double
+was balanced by addition of sucrose (100 g L1) in the polyvinyl        emulsion cores containing alginate with a modied (4-inlet)
+alcohol (PVA, 10% w/v) and LB-containing outer aqueous phase.           design of the original design suggested by Arriaga and co-
+Use of PVA facilitates droplet break-up by increasing the outer         workers (ESI Fig. 3†).52 In this device, two alginate solutions,
+aqueous phase viscosity and it functions as a surfactant. Using         one containing 36 mM CaEDTA and the other containing
+ow rates of 50 mL h1, 200 mL h1 and 800 mL h1, for the inner,       36 mM ZnEDDA, both with 36 mM MOPS and a nal pH of 6.7,
+middle and outer phase, respectively, resulted in double                were injected via separate inlets and meet in a co-ow region in
+emulsions with inner diameter of 44.4  2.4 mm and outer                the device (ESI Fig. 3a†). A higher concentration of alginate was
+diameter of 76.1  1.7 mm (Fig. 7c).                                    necessary to enable gelation of the core. We use 0.6% (w/v)
+    P. putida-laden double emulsions were arranged in micro-            alginate instead of 0.15% (w/v) as was previously used for the
+arrays inside a 3D PDMS-based microarray chamber (Fig. 8).              encapsulation of P. putida in double emulsions. The device was
+
+
+
+114836 | RSC Adv., 2016, 6, 114830–114842                                                   This journal is © The Royal Society of Chemistry 2016
+Paper                                                                                                                      RSC Advances
+
+
+                                                                        double-cored double emulsions with one core of CaCl2 and the
+                                                                        other of alginate to initiate core-gelation upon coalescence of
+                                                                        the two inner emulsions,57 CLEX gelation is not dependent on
+                                                                        producing such structures as the two streams of alginate with
+                                                                        chelated gelling and exchange ions may co-ow for relatively
+                                                                        long timeframes prior to droplet formation and subsequent
+                                                                        gelation of the double emulsion cores.
+
+
+                                                                        Experimental
+                                                                        Preparation of precursor solutions
+                                                                        All chemicals were purchased from Sigma-Aldrich unless stated
+                                                                        otherwise. Deionized water (DIW) with a resistivity of 15 MU cm
+                                                                        (Milli-Q™, Millipore) was used for the preparation of all
+                                                                        samples. Alginate from L. hyperborea stipe with MW of 275 
+                                                                        103 g mol1 and guluronic-residue fraction of FG ¼ 0.68 was
+                                                                        dissolved in DIW to 3% (w/v) and used as stock solution. Two
+                                                                        alginate solutions containing (1) CaEDTA and MOPS and (2)
+                                                                        ZnEDDA and MOPS were used to synthesize the alginate
+                                                                        microbeads and prepared as follows: (1) 0.5 M solution of CaCl2
+                                                                        was mixed with 0.5 M ethylenediaminetetraacetic acid (EDTA)
+                                                                        and 0.5 M 3-(N-morpholino)propanesulfonic acid (MOPS) fol-
+                                                                        lowed by a pH adjustment to pH 6.7 with HCl and NaOH. 3% (w/
+                                                                        v) alginate solution was added to provide a nal concentration
+                                                                        of 0.6% (w/v) alginate, 84 mM Ca2+, 84 mM EDTA, 40 mM MOPS.
+                                                                        (2) 0.5 M solution of Zn(CH3CO2)2 was mixed with ethylenedi-
+                                                                        amine-N,N0 -diacetic acid (EDDA) and 0.5 M 3-(N-morpholino)
+                                                                        propanesulfonic acid (MOPS) followed by a pH adjustment to
+                                                                        pH 6.7 with HCl and NaOH. 3% (w/v) alginate solution was
+                                                                        added to provide a nal concentration of 0.6% (w/v) alginate,
+                                                                        84 mM Ca2+, 84 mM EDTA, 40 mM MOPS.
+                                                                            The outer aqueous phase used for double emulsion
+                                                                        synthesis consisted of 10% (w/v) polyvinyl alcohol (PVA, MW ¼
+                                                                        13 000–23 000 g mol1) and 100 g L1 sucrose. For the inner
+                                                                        phase, we used 0.15% (w/v) alginate dissolved in Lysogeny broth
+                                                                        (LB) growth medium.
+                                                                            For double emulsions synthesis with alginate hydrogel cores,
+                                                                        two alginate solutions were used and these were identical to the
+Fig. 7   (a) P. putida KT2440 were encapsulated in double emulsions     solutions used to produce alginate microbeads.
+utilizing a 3D droplet based microﬂuidic device. (b) A phase contrast
+image of P. putida-laden double emulsions captured with a quantita-
+                                                                        Fabrication of microuidic devices
+tive phase contrast microscope (Zeiss axio observer Z1). (c) The
+produced double emulsions displayed a narrow size distribution for      The microuidic devices were fabricated using so-lithography
+both the inner core size (Di) and outer dimension (Do).                 techniques. A negative photoresist (SU8-3050, MicroChem
+                                                                        Corp.) was spun onto a silicon wafer (University Wafers) to
+                                                                        obtain the desired thickness of the microuidic device (40 mm).
+operated for over 6 hours and no stagnation point gelation was          The wafer was subsequently so baked (65  C for 1 min followed
+observed, even though the two alginate streams are in contact           by 95  C for 15 min). Emulsion lms were aligned with the CAD
+for 0.2 seconds prior to double emulsion formation (net ow            designs (JD Photo-Tools, UK) of the microuidic channels on
+rate of 100 mL h1 through a 5000 mm  50 mm  20 mm (xyz)              top of the photoresist coated wafer and exposed with UV light
+microchannel).                                                          (wavelength 360 nm, exposure energy of 250 mJ cm2) to cure
+   Double emulsions with hydrogel cores have recently gained            the channel features onto the wafer. The wafer was post expo-
+much attention since they may be used as templates for                  sure baked using a hot plate (65  C for 1 min and 95  C for 5
+hydrogel-core polymersome synthesis. Hydrogel-core polymer-             min) and subsequently developed for 8 min while stirring using
+somes oﬀer enhanced stability and sustained release of                  a resist developer (mr-Dev 600, Micro Resist Technology GmbH,
+encapsulated cargo55 and brings us one step closer to synthe-           Germany). The wafers were then treated with uorosilane
+sizing articial cells.56 While others have opted to produce            (1H,1H,2H,2H-peruorooctyl(trichlorosilane)) for 45 min in
+
+
+This journal is © The Royal Society of Chemistry 2016                                             RSC Adv., 2016, 6, 114830–114842 | 114837
+RSC Advances                                                                                                                                Paper
+
+
+
+
+Fig. 8 (a) Micrograph time series of 3  3 double emulsions in a 3D PDMS microarray device. The double emulsions are laden with P. putida and
+covered in LB medium containing 10% (w/v) PVA, sucrose (100 g L1) and m-toluic acid (0.5 mM). The microarrays of encapsulated P. putida
+where followed over 4 hours to monitor the growth of the cells inside the double emulsions. The ﬂuorescence signal from the P. putida indicates
+GFP production as a consequence of transport of m-toluic acid across the double emulsion layer. Some of the double emulsions burst after 4
+hours indicating an imbalance of osmotic pressure between the core and surrounding of the double emulsions. (b) Magniﬁcation of the boxed
+areas (blue) in (a). All images are merged images of bright ﬁeld image and ﬂuorescent signal captured with a confocal microscope (Leica SP5).
+
+
+
+a vacuum chamber to avoid adhesion of polydimethyl siloxane              and avoid backow of the polyelectrolyte. Aer 5 min, the u-
+(PDMS, Dow Corning®). PDMS with 10 wt% initiator (Sylgard                orosilane containing HFE7500 was swapped with pure HF7500
+184 kit, Dow Corning®) was casted onto the silanized wafer in            and continuous injection of this liquid was performed until the
+a Petri dish and baked for 3 hours. The PDMS was subsequently            hydrophilic treatment was completed.
+peeled oﬀ the SU8 structured wafer, punched with 1 mm                        Two complementary molds were made on the same wafer for
+diameters to enable connection of plastic tubes at the inlets and        the fabrication of 3D PDMS microarray chamber devices; one
+outlets, plasma treated using a plasma cleaner (Femto, Diener            mold for the channel (80 mm tall) and another for the wells (80
+Electronics) and bonded to a slab of PDMS. The PDMS micro-               mm deep). PDMS was cured on both molds, peeled and punched
+uidic devices were baked for 24 h aer bonding and treated              as described and nally plasma treated and bonded. Alignment
+with 1% (v/v) of uorosilane stated above in hydrouoroether             of the complementary PDMS parts was aided by the addition of
+(HFE7500, 3M®) for 5 min to make the microuidic channel                 water to delay the bonding process. The water was subsequently
+surfaces uorophilic.                                                    removed by heating the device at 65  C for 30 min. The nal
+   The 3D PDMS double emulsion device was fabricated as                  device is depicted in ESI Fig. 1.† No surface treatment was
+demonstrated by Arriaga and co-workers (Fig. 7a).52 In short, the        needed for these channels.
+photoresist molds were fabricated as described above with three
+repeated photolithographic steps to produce structures with              Fabrication of PEI microarrays
+three diﬀerent heights (20 mm, 40 mm and 60 mm). Comple-
+                                                                         Microcontact printing (mCP) was used to deposit chemicals in
+mentary molds on the same wafer (mirror images) were also
+                                                                         pre-dened patterns on 35 mm glass slides from Wilco-dish sets
+made; these having two diﬀerent heights (20 mm, 40 mm). PDMS
+                                                                         (Wilco Wells). The glass slides were immersed in acetone
+was cured on both molds, peeled and punched as described and
+                                                                         (VWR), rinsed with 96% ethanol, rinsed with MilliQ water and
+nally plasma treated and aligned as demonstrated elsewhere.58
+                                                                         blow-dried with nitrogen prior to the following steps. For
+The channel in which the outer aqueous phase enters was
+                                                                         PEGylation, the slides were coated with poly-L-lysine (20 000 g
+rendered hydrophilic by continuous injection of poly-
+                                                                         mol1) graed with PEG (2000 g mol1) (PLL-g-PEG, Susos) by
+(diallyldimethylammonium chloride) solution (Mw ¼ 200 000–
+                                                                         immersion in aqueous 0.1 mg mL1 PLL-g-PEG buﬀered
+350 000 g mol1) dissolved in 2 M NaCl, while simultaneously
+                                                                         (10 mM HEPES, pH 7.4) solution for 60 minutes. The slides were
+injecting 1% (v/v) uorosilane containing HFE7500 from the
+                                                                         subsequently rinsed, rst in phosphate buﬀered saline, then in
+middle phase channel inlet to render this channel uorophilic
+                                                                         MilliQ water and nally dried with nitrogen. mCP of patterns
+
+
+114838 | RSC Adv., 2016, 6, 114830–114842                                                     This journal is © The Royal Society of Chemistry 2016
+Paper                                                                                                                 RSC Advances
+
+
+onto the PEGylated slides was carried out using PDMS stamps       droplets of the alginate microbeads prepared in the micro-
+as previously reported.8 PDMS stamps were made using so          uidic device as well as for the stabilization of the double
+lithography, similar to that used for the fabrication of the      emulsions.
+microuidic devices. The PDMS stamps were 20 mm tall and
+consisted of 10  10 microarrays of squares (50  50 mm)          Encapsulation of microorganisms in alginate microbeads
+separated by 50 mm and were used to introduce patterns of         with droplet microuidics
+poly(ethyleneimine) (PEI, Mw 750.000 by LS, 50 wt% in H2O).
+                                                                  The microuidic device used for the encapsulation of cells in
+The stamps were incubated with aqueous 1 wt% PEI for 15
+                                                                  alginate hydrogels (Fig. 3a) exploit hydrodynamic ow focusing
+minutes, blow dried with nitrogen and placed pattern-side
+                                                                  for emulsication of alginate pregel solutions and has previ-
+down on the PEGylated glass slides for 20 minutes. A weight
+                                                                  ously been described by our group.37 The outer phase consists of
+of 100 g was placed on top of the stamp to ensure good contact
+                                                                  hydrouoroether (HFE7500, 3M®) with 1% (w/v) of the uori-
+between the glass slide and the stamp during deposition of PEI.
+                                                                  nated surfactant and two aqueous inner phases: (1) precursor
+Aer patterning, the Wilco dishes were assembled according to
+                                                                  0.6% (w/v) alginate solution with 84 mM CaEDTA and 40 mM
+the specication by the manufacturer.
+                                                                  MOPS at pH 6.7 and (2) precursor 0.6% (w/v) alginate solution
+                                                                  with 84 mM ZnEDDA and 40 mM MOPS at pH 6.7. We applied
+Microorganisms and growth conditions
+                                                                  a recently reported method for introducing Ca2+ for controlling
+The two bacterial species Pseudomonas putida KT2440 and           kinetic of ionotropic gelation of alginate.36 The approach
+Synechocystis sp. PCC 6803 were used in addition to the algae     exploits an ion exchange mechanism yielding a biocompatible
+Chlamydomonas reinhardtii CC-4532. The microorganisms             and device friendly gelation process of alginate under physio-
+where cultured under the following conditions: P. putida          logical pH.37 The concentration of the microorganism and the
+KT2440 (TOL plasmid cured derivative45) was grown in LB           ow rates of the microorganism dispersion and alginate solu-
+medium (10 g L1 tryptone; 5 g L1 yeast extract; 5 g L1 NaCl)   tions were controlled to obtain microbeads with only a few
+supplemented with 50 mg mL1 kanamycin at 30  C over-night       bacteria in each gel bead. Following the microuidic assisted
+in shake asks. Two diﬀerent strains carrying diﬀerent plas-      droplet generation and on-chip gelation, the cells immobilized
+mids, pSB-B1b or a derivative of pSB-M1g, pHH100-GFP,59 were      in the alginate microbeads were collected in a cell ask con-
+used to express the green orescent protein variant mut3 (GFP).   taining appropriate medium for the encapsulated cells under
+The pSB-B1b and pHH100-GFP plasmids express GFP from the          constant stirring. We used 10% (v/v) LB in TAP, BG 11 medium
+AraC/PBAD or XylS/Pm positive regulator/promoter systems,         and TAP medium for the P. putida, Synechosystis and Chlamy-
+respectively. GFP expression by the AraC/PBAD system is induced   domonas respectively. The collected microbeads were subse-
+by L-arabinose, whereas methylbenzoic (MB) or m-toluic acid       quently washed to remove the uorinated surfactant by adding
+induces the XylS/Pm system. Both plasmids are based on a mini-    20% (v/v) peruorooctanol (PFO) to the collection tube, centri-
+RK2 replicon with a kanamycin gene rendering bacteria             fuging at 2000 rpm for 2 min and discarding the supernatant
+carrying the plasmids resistant to the antibiotic kanamycin.      (oil, surfactant and PFO). The microbeads were nally re-
+Both plasmids were transferred into P. putida KT2440 by elec-     suspended in appropriate cell medium. A Leica SP5 confocal
+troporation.60 Synechocystis sp. PCC 6803 cells were grown in     microscope was used to investigate the microorganisms that
+200 mL of BG 11 media61 with 5 mM glucose at 30  C under         were encapsulated in microbeads. Image in Fig. 3a was captured
+continuous illumination (20 mE m2 s1) for 72 hours before        with a Fastcam SA3 high speed camera (Photron). Image in
+encapsulation. The alga Chlamydomonas reinhardtii CC-4532         Fig. 3b was captured with the Leica SP5.
+was grown in TAP medium62 at 18  C under continuous illu-
+mination (20 mE m2 s1) for 72 hours before encapsulation.        Micro-pipette aspiration and re-suspension of selected
+                                                                  encapsulated bacteria
+Immobilization of microorganisms on microarrays
+                                                                  A mixture of two cultures of P. putida, 20% containing the pSB-
+A small sample volume (100 mL) of dispersed bacteria or algae    B1 plasmid and 80% carrying the p100-GFP plasmid, were
+in the culture medium (see above) was placed on the PEI           encapsulated in alginate microbeads. The microbeads were
+microarray and incubated for 10 min (P. putida) or 30 min         stored in 10% (v/v) LB medium in TAP containing 50 mM
+(Synechosystis and Chlamydomonas). Unattached microorgan-         arabinose. The arabinose induces GFP production only in the
+isms were removed from the microarrays by ushing with            bacteria carrying the pSB-B1 plasmid. The microbeads were
+appropriate growth medium for the microorganism in question       subsequently anchored on PEI microarrays as described above,
+before covering the surfaces with medium.                         covered in medium, and imaged using a confocal microscope
+                                                                  (Leica SP5). The encapsulated P. putida containing the pSB-B1
+Synthesis of biocompatible uorinated surfactant                  plasmid and thus synthesizing GFP in presence of arabinose
+A biocompatible uorinated surfactant containing two oligo-       was easily detected with the confocal microscope and collected
+meric peruorinated polyethers (Krytox® FSH 157, DuPont)          using a glass capillary (Do: 100–120 mm Di: 30–50 mm) mounted
+attached to polyethylene glycol (Jeﬀamine® ED-2003,               on a micromanipulator and connected to a syringe (BD plastic)
+Huntsman) was synthesized as described by Holze and               with plastic tubing. A single microbead was ejected into
+coworkers.63 The surfactant was used to stabilize the emulsion    a disposable tube (BD Falcon®) with LB-medium containing 50
+
+
+This journal is © The Royal Society of Chemistry 2016                                       RSC Adv., 2016, 6, 114830–114842 | 114839
+RSC Advances                                                                                                                          Paper
+
+
+mg mL1 kanamycin and incubated over night at 30  C under          based analysis of a high number of single cells in ordered
+constant agitation. Aer 24 hours incubation the cells originally   arrays. Such microarray presentation opens for eﬃcient
+transferred to the tube by micropipette assisted transfer of        microscopic inspection of high numbers of single cells,
+a particular alginate micro bead had given rise to a high number    including longitudinal studies. The approach does not involve
+of bacterial cells. Arabinose was added to the suspension to        direct contact between the encapsulated cells and the surface of
+a nal concentration of 50 mM. The culture was subsequently         the arrays, and the successful presentation of the microorgan-
+incubated (1 hour, 30  C) before the bacteria where imaged         isms are therefore independent of the specic adhesion
+using the confocal microscope.                                      capacities of the microorganism to the surface. The two
+                                                                    encapsulation strategies presented here oﬀer diﬀerent micro-
+Anchoring of cell-loaded alginate hydrogels onto micro-             environments for the cells and the choice between the two
+patterned PEI microarray                                            strategies will ultimately rely on the scope of the experiment to
+                                                                    be performed.
+The washed cell loaded microbeads were immobilized on the
+                                                                        In this paper subsequent isolation of identied single algi-
+PEI microarrays. This was carried out by adding 0.5–1 mL of
+                                                                    nate microbeads from the array and regrowth of the cellular
+medium containing approximately 20 mL of cell-loaded alginate
+                                                                    content of the isolated bead was also demonstrated. This
+hydrogels per 1 mL of medium onto the PEI patterned glass
+                                                                    illustrates that sensitive single cell analysis, including extension
+surfaces and allowed the beads to sediment for 15 minutes.
+                                                                    to PCR-based protocols for measuring large panels of mRNA
+Unanchored alginate microbeads were removed by rinsing with
+                                                                    from single cells, can be applied on cells identied in hetero-
+medium using a disposable pipette. Care was taken to avoid
+                                                                    geneous populations through microscopy of arrays. In addition
+drying of the microarray while rinsing. Aer rinsing, the dish
+                                                                    to the fundamental interest in understanding heterogeneity in
+was lled with the medium appropriate for the microorganism
+                                                                    bacterial populations, such studies are also likely to have clin-
+in question.
+                                                                    ical relevance related to the topics such as chronic infections
+                                                                    and antibiotic resistance in microorganisms. The array concept
+Encapsulation of P. putida in (W/O/W) double emulsions and
+                                                                    presented here is not limited to the studied microorganisms
+injection into 3D PDMS microarray chamber device
+                                                                    and may be utilized to encapsulate mammalian cells as well.36,37
+The microuidic device used for the encapsulation of P. putida      This opens for additional applications such as cell-based assays
+in double emulsions (Fig. 7a) exploit hydrodynamic ow              for drug screening64 and for the study of the interplay between
+focusing and a 3D step for emulsication and has previously         biochemical and biophysical cues that control adipogenic
+been described by others.52 A P. putida-containing inner            diﬀerentiation of hMSCs,65 for example.
+aqueous phase with 0.15% (w/v) alginate dissolved from 3% (w/
+v) with LB-medium was injected with a ow rate of 50 mL h1.
+                                                                    Acknowledgements
+The same uorinated oil and uorosurfactant used for the
+production of alginate microbeads was used, here as the middle      The Research Council of Norway is acknowledged for the
+phase, and injected with a ow rate of 200 mL h1. The outer        support to the Norwegian Micro and Nano-Fabrication Facility,
+aqueous phase consisted of 10% (w/v) PVA dissolved in LB-           NorFab (197411/V30). GE is nancially supported by the Swiss
+medium and 100 g L1 sucrose and was injected with a ow            National Science Foundation (SNSF, No. 200021_155997). We
+rate of 800 mL h1. The double emulsions were collected in 1 mL     are grateful to Rahmi Lale, Gunvor Røkke and Jacob Joseph
+Eppendorf® tubes. Images in Fig. 7a were captured with the          Lamb for supplying the microorganisms used in this work. Berit
+high speed camera. Image in Fig. 7c was captured with a quan-       Løkensgard Strand is thanked for the generous donation of
+titative phase contrast microscope (Zeiss axio observer Z1).        alginate samples used in this work. The authors would like to
+    P. putida-laden double emulsions were injected into the 3D      thank David C. Bassett for scientic discussions related to this
+PDMS microarray chamber device using a plastic syringe (BD          work.
+plastic) with plastic tubing while monitoring using an inverted
+optical microscope (Olympus IX70). The double emulsions were
+                                                                    References
+le for 2 min to sediment and ushed out with a solution
+containing 10% (w/v) PVA dissolved in LB-medium, 100 g L1           1 M. B. Elowitz, A. J. Levine, E. D. Siggia and P. S. Swain,
+sucrose and 0.5 mM m-toluic acid. Images in ESI Fig. 1† were           Science, 2002, 297, 1183–1186.
+captured with the high speed camera.                                 2 I. Golding, J. Paulsson, S. M. Zawilski and E. C. Cox, Cell,
+                                                                       2005, 123, 1025–1036.
+Conclusions                                                          3 A. Schmid, H. Kortmann, P. S. Dittrich and L. M. Blank, Curr.
+                                                                       Opin. Biotechnol., 2010, 21, 12–20.
+The development of techniques to study bacterial populations         4 A. Gruenberger, W. Wiechert and D. Kohlheyer, Curr. Opin.
+at the single cell level provides a means to enhance our               Biotechnol., 2014, 29, 15–23.
+understanding of heterogeneity in bacterial populations,             5 V. Lecault, A. K. White, A. Singhal and C. L. Hansen, Curr.
+including their underlying causes. We propose the encapsula-           Opin. Chem. Biol., 2012, 16, 381–390.
+tion of microorganisms in micron sized alginate hydrogels and        6 B. Okumus, S. Yildiz and E. Toprak, Curr. Opin. Biotechnol.,
+double emulsions as an easy and versatile method for imaged            2014, 25, 30–38.
+
+
+114840 | RSC Adv., 2016, 6, 114830–114842                                               This journal is © The Royal Society of Chemistry 2016
+Paper                                                                                                                       RSC Advances
+
+
+ 7 A. Cerf, J.-C. Cau, C. Vieu and E. Dague, Langmuir, 2009, 25,       32 H. C. Neu, Science, 1992, 257, 1064–1073.
+   5731–5736.                                                          33 T. U. Berendonk, C. M. Manaia, C. Merlin, D. Fatta-Kassinos,
+ 8 N. B. Arnnnsdottir, V. Ottesen, R. Lale and M. Sletmoen,              E. Cytryn, F. Walsh, H. Bürgmann, H. Sørum, M. Norström,
+   PLoS One, 2015, 10, e0128162.                                          M.-N. Pons, N. Kreuzinger, P. Huovinen, S. Stefani,
+ 9 N. Arnnnsdottir, A. Bjørkøy, R. Lale and M. Sletmoen, RSC             T. Schwartz, V. Kisand, F. Baquero and J. L. Martinez, Nat.
+   Adv., 2016, 6, 36198–36206.                                            Rev. Microbiol., 2015, 13, 310–317.
+10 A. Pannier, U. Soltmann, B. Soltmann, R. Altenburger and            34 C. Brunot, L. Ponsonnet, C. Lagneau, P. Farge, C. Picart and
+   M. Schmitt-Jansen, J. Mater. Chem. B, 2014, 2, 7896–7909.              B. Grosgogeat, Biomaterials, 2007, 28, 632–640.
+11 R. Iino, Y. Matsumoto, K. Nishino, A. Yamaguchi and                 35 A. Akinc, M. Thomas, A. M. Klibanov and R. Langer, J. Gene
+   H. Noji, Frontiers in Microbiology, 2013, 4, 300.                      Med., 2005, 7, 657–663.
+12 A. I. Hochbaum and J. Aizenberg, Nano Lett., 2010, 10, 3717–        36 D. C. Bassett, A. G. Håti, T. B. Melø, B. T. Stokke and
+   3721.                                                                  P. Sikorski, J. Mater. Chem. B, 2016, 4, 6175–6182.
+13 S. Rozhok, Z. Fan, D. Nyamjav, C. Liu, C. A. Mirkin and             37 A. G. Håti, D. C. Bassett, J. M. Ribe, P. Sikorski, D. A. Weitz
+   R. C. Holz, Langmuir, 2006, 22, 11251–11254.                           and B. T. Stokke, Lab Chip, 2016, 16, 3718–3727.
+14 A. Cerf, J.-C. Cau and C. Vieu, Colloids Surf., B, 2008, 65, 285–   38 D. J. Collins, A. Neild, A. deMello, A.-Q. Liu and Y. Ai, Lab
+   291.                                                                   Chip, 2015, 15, 3439–3459.
+15 L. Xu, L. Robert, O. Qi, F. Taddei, Y. Chen, A. B. Lindner and      39 A. R. Abate, C.-H. Chen, J. J. Agresti and D. A. Weitz, Lab
+   D. Baigl, Nano Lett., 2007, 7, 2068–2072.                              Chip, 2009, 9, 2628–2631.
+16 D. B. Weibel, A. Lee, M. Mayer, S. F. Brady, D. Bruzewicz,          40 D. Matulis, I. Rouzina and V. A. Bloomeld, J. Mol. Biol.,
+   J. Yang, W. R. DiLuzio, J. Clardy and G. M. Whitesides,                2000, 296, 1053–1063.
+   Langmuir, 2005, 21, 6436–6442.                                      41 J. Fu and J. B. Schlenoﬀ, J. Am. Chem. Soc., 2016, 138, 980–
+17 M. M. Mossoba, S. F. Al-Khaldi, J. Kirkwood, F. S. Fry,                990.
+   J. Sedman and A. A. Ismail, Vib. Spectrosc., 2005, 38, 229–235.     42 V. G. Bruce, J. Protozool., 1970, 17, 328–334.
+18 J.-H. Kim, D.-Y. Lee, J. Hwang and H.-I. Jung, Microuid.           43 J. J. Lamb, J. J. Eaton-Rye and M. F. Hohmann-Marriott, Curr.
+   Nanouid., 2009, 7, 829–839.                                           Microbiol., 2013, 67, 123–129.
+19 J. Kim, Y.-H. Shin, S.-H. Yun, D.-S. Choi, J.-H. Nam, S. R. Kim,    44 M. Fernández, S. Conde, J. de la Torre, C. Molina-Santiago,
+   S.-K. Moon, B. H. Chung, J.-H. Lee, J.-H. Kim, K.-Y. Kim,              J.-L. Ramos and E. Duque, Antimicrob. Agents Chemother.,
+   K.-M. Kim and J.-H. Lim, J. Am. Chem. Soc., 2012, 134,                 2012, 56, 1001–1009.
+   16500–16503.                                                        45 M. I. Ramos-Gonzalez, M. J. Campos and J. L. Ramos, J.
+20 I. Wong, X. Ding, C. Wu and C.-M. Ho, RSC Adv., 2012, 2,               Bacteriol., 2005, 187, 4033–4041.
+   7673–7676.                                                          46 B. Amsden, Macromolecules, 1998, 31, 8382–8395.
+21 P. Panda, S. Ali, E. Lo, B. G. Chung, T. A. Hatton,                 47 X. Wang, S. A. Koehler, J. N. Wilking, N. N. Sinha,
+   A. Khademhosseini and P. S. Doyle, Lab Chip, 2008, 8,                  M. T. Cabeen, S. Srinivasan, A. Seminara, S. Rubinstein,
+   1056–1061.                                                             Q. Sun and M. P. Brenner, Appl. Microbiol. Biotechnol.,
+22 A. Kumachev, J. Greener, E. Tumarkin, E. Eiser,                        2016, 100, 4607–4615.
+   P. W. Zandstra and E. Kumacheva, Biomaterials, 2011, 32,            48 N. Q. Balaban, J. Merrin, R. Chait, L. Kowalik and S. Leibler,
+   1477–1483.                                                             Science, 2004, 305, 1622–1625.
+23 W.-H. Tan and S. Takeuchi, Adv. Mater., 2007, 19, 2696–2701.        49 J. Yan, W.-A. C. Bauer, M. Fischlechner, F. Hollfelder,
+24 J. Wan, Polymers, 2012, 4, 1084–1108.                                  C. F. Kaminski and W. T. S. Huck, Micromachines, 2013, 4,
+25 P. de Vos, M. Bučko, P. Gemeiner, M. Navrátil, J. Švitel,           402–413.
+   M. Faas, B. L. Strand, G. Skjak-Braek, Y. A. Morch,                 50 S. Ma, W. T. S. Huck and S. Balabani, Lab Chip, 2015, 15,
+   A. Vikartovská, I. Lacı́k, G. Kolláriková, G. Orive,                4291–4301.
+   D. Poncelet, J. L. Pedraz and M. B. Ansorge-Schumacher,             51 J. G. Riess and M. P. Kra, Artif. Cells, Blood Substitutes,
+   Biomaterials, 2009, 30, 2559–2570.                                     Immobilization Biotechnol., 1997, 25, 43–52.
+26 S. Utech, R. Prodanovic, A. S. Mao, R. Ostafe, D. J. Mooney         52 L. R. Arriaga, E. Amstad and D. A. Weitz, Lab Chip, 2015, 15,
+   and D. A. Weitz, Adv. Healthcare Mater., 2015, 4, 1628–1633.           3335–3340.
+27 Y.-H. Lin, Y.-W. Yang, Y.-D. Chen, S.-S. Wang, Y.-H. Chang          53 A. R. Abate, J. Thiele, M. Weinhart and D. A. Weitz, Lab Chip,
+   and M.-H. Wu, Lab Chip, 2012, 12, 1164–1173.                           2010, 10, 1774–1776.
+28 L. Yu, M. C. W. Chen and K. C. Cheung, Lab Chip, 2010, 10,          54 S. C. Kim, D. J. Sukovich and A. R. Abate, Lab Chip, 2015, 15,
+   2424–2432.                                                             3163–3169.
+29 P. S. Stewart and M. J. Franklin, Nat. Rev. Microbiol., 2008, 6,    55 S.-H. Kim, J. W. Kim, D.-H. Kim, S.-H. Han and D. A. Weitz,
+   199–210.                                                               Small, 2013, 9, 124–131.
+30 Y. Zhang, Y.-P. Ho, Y.-L. Chiu, H. F. Chan, B. Chlebina,            56 C. Martino, T. Y. Lee, S.-H. Kim and A. J. deMello,
+   T. Schuhmann, L. You and K. W. Leong, Biomaterials,                    Biomicrouidics, 2015, 9, 024101.
+   2013, 34, 4564–4572.                                                57 T. Y. Lee, R. Praveenkumar, Y.-K. Oh, K. Lee and S.-H. Kim, J.
+31 H. F. Chan, Y. Zhang, Y.-P. Ho, Y.-L. Chiu, Y. Jung and                Mater. Chem. B, 2016, 4, 3232–3238.
+   K. W. Leong, Sci. Rep., 2013, 3, 3462.
+
+
+This journal is © The Royal Society of Chemistry 2016                                              RSC Adv., 2016, 6, 114830–114842 | 114841
+RSC Advances                                                                                                                          Paper
+
+
+58 A. Rotem, A. R. Abate, A. S. Utada, V. Van Steijn and             63 C. Holtze, A. C. Rowat, J. J. Agresti, J. B. Hutchison,
+   D. A. Weitz, Lab Chip, 2012, 12, 4263–4268.                          F. E. Angile, C. H. J. Schmitz, S. Koster, H. Duan,
+59 S. Balzer, V. Kucharova, J. Megerle, R. Lale, T. Brautaset and       K. J. Humphry, R. A. Scanga, J. S. Johnson, D. Pisignano
+   S. Valla, Microb. Cell Fact., 2013, 12, 26.                          and D. A. Weitz, Lab Chip, 2008, 8, 1632–1639.
+60 K. H. Choi, A. Kumar and H. P. Schweizer, J. Microbiol.           64 S. Ahadian, J. Ramon-Azcon, M. Estili, R. Obregon, H. Shiku
+   Methods, 2006, 64, 391–397.                                          and T. Matsue, Biosens. Bioelectron., 2014, 59, 166–173.
+61 J. J. Eaton-Rye, in Photosynthesis Research Protocols, ed. R.     65 S. Gobaa, S. Hoehnel and M. P. Lutolf, Integr. Biol., 2015, 7,
+   Carpentier, 2011, 2nd edn, vol. 684, pp. 295–312.                    1135–1142.
+62 D. S. Gorman and R. P. Levine, Proc. Natl. Acad. Sci. U. S. A.,
+   1965, 54, 1665–1669.
+
+
+
+
+114842 | RSC Adv., 2016, 6, 114830–114842                                               This journal is © The Royal Society of Chemistry 2016
+

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+        <caption><strong>学生成绩单</strong></caption>
+        <tr>
+            <th>姓名</th>
+            <th>成绩</th>
+            <th>评语</th>
+        </tr>
+        <tr>
+            <td>小哥哥</td>
+            <td>90</td>
+            <td>优秀</td>
+        </tr>
+        <tr>
+            <td>小姐姐</td>
+            <td>85</td>
+            <td>良好</td>
+        </tr>
+        <tr>
+            <td>总结</td>
+            <td>郎才女貌</td>
+            <td>天作之合</td>
+        </tr>
+    </table>
+    <hr>
+    <table border="1">
+        <caption><strong>合并单元格</strong></caption>
+        <tr>
+            <th>姓名</th>
+            <th>成绩</th>
+            <th>评语</th>
+        </tr>
+        <tr>
+            <td>小哥哥</td>
+            <td rowspan="2">90</td>
+            <td>优秀</td>
+        </tr>
+        <tr>
+            <td>小姐姐</td>
+            <!-- <td>85</td> -->
+            <td>良好</td>
+        </tr>
+        <tr>
+            <td>总结</td>
+            <td colspan="2">郎才女貌</td>
+            <!-- <td>天作之合</td> -->
+        </tr>
+    </table>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-02",
+  "scope": "Local storyboard study accompanying homepage v4.1; not production redesign",
+  "audience": "iGEM team, scientific reviewers and artists",
+  "intent": "Evaluate restrained biological illustration and phenotype-first storytelling",
+  "fontSource": "fudan/wiki/.vitepress/theme/garden/tokens.css:11",
+  "paletteSource": "fudan/wiki/.vitepress/theme/garden/tokens.css:2",
+  "framework": "Production Vue/VitePress; standalone HTML study",
+  "motion": "Existing project includes gsap and motion-v; study uses CSS only",
+  "preserve": ["GlycoGarden palette", "font roles", "three typography roles", "butterfly as production guide"],
+  "verification": "5 widths, 5 phases, keyboard, reduced-motion; visual review requires artist upgrades"
+}

@@ -1,0 +1,21 @@
+# Nested git repositories (versioned and pushed independently)
+fudan/
+glycogarden/
+hardware/
+model/
+fudan_2024_software/fudan_2024/
+wiki_before/fudan_2023_wiki/
+wiki_before/fudan_2024_wiki/
+wiki_before/fudan_2025_wiki/
+wiki_before/ju-krakow_2024_wiki/
+wiki_before/msp-maastricht_2025_wiki/
+wiki_before/wageningenur_2023_wiki/
+
+网站搭建学习/docs-demo/
+网站搭建学习/vitepress_homework/
+
+# Files exceeding GitHub's 100MB hard limit (kept local only)
+art/promotion video/promotion video.mp4
+实验/0929/屏幕录制 2026-09-29 231005.mp4
+实验/9.24酵母菌包裹/OD600 0.256 未稀释-接收40min.avi
+寒培.zip

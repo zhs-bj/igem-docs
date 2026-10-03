@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .box {
+            margin: 50px auto;
+            width: 640px;
+            height: 50px;
+        }
+        li {
+            float: left;
+            width: 80px;
+            height: 50px;
+            background-color: #ffc0cb;
+            font-size: 16px;
+            list-style: none;
+            text-align: center;
+        }
+        a {
+            /* 最好a的范围可以大一点，方便点中 */
+            width: 80px;
+            height: 50px;
+            line-height: 50px;
+            text-align: center;
+            text-decoration: none;
+            color: white;
+        }
+        li:hover {
+            background-color: #008000;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <!-- 小米网页做主导航都是li里面a，这样浏览器解析效率会高 -->
+        <ul>
+            <li><a href="#">新闻1</a></li>
+            <li><a href="#">新闻2</a></li>
+            <li><a href="#">新闻3</a></li>
+            <li><a href="#">新闻4</a></li>
+            <li><a href="#">新闻5</a></li>
+            <li><a href="#">新闻6</a></li>
+            <li><a href="#">新闻7</a></li>
+            <li><a href="#">新闻8</a></li>
+        </ul>
+    </div>
+</body>
+</html>

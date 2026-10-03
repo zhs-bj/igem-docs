@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>input标签的基本使用</h1>
+    <!-- form表示表单域 -->
+     <form action="">
+        <!-- 写什么就是什么，placeholder是占位符 -->
+    文本框：<input type="text" placeholder="请输入用户名">
+    <br>
+    <br>
+    <!-- 书写的内容都会变成点点显示 -->
+    密码框：<input type="password" placeholder="请输入密码">
+    <br>
+    <br>
+    <!-- 多选一 checked为默认选中 -->
+    单选框：<input type="radio">
+    性别：<input type="radio" name="sex">男 
+    <input type="radio" name="sex" checked>女
+    <br>
+    <br>
+    多选框：<input type="checkbox">
+    <br>
+    兴趣爱好：<input type="checkbox" name="hobby" >篮球 <input type="checkbox" name="hobby">足球 <input type="checkbox" name="hobby">羽毛球
+    <br>
+    <br>
+    <!-- mutiplt可上传多个文件 -->
+    上传文件：<input type="file" multiple>
+    <br>
+    <br>
+    <!-- 按钮 -->
+     <input type="submit">
+     <input type="reset">
+     <!-- value用来给按钮显示字 -->
+     <input type="button" value="普通按钮">
+     <hr>
+     <h1>button标签</h1>
+      <button>我是按钮</button>
+      <button type="submit">提交按钮</button>
+      <button type="reset">重置按钮</button>
+      <button type="button">普通按钮，没有任何功能</button>
+     </form>
+     <hr>
+     <h1>select下拉菜单标签</h1>
+     来自地区：
+     <select>
+        <option>北京</option>
+        <option selected>上海</option>
+        <option>广州</option>
+        <option>深圳</option>
+     </select>
+     <hr>
+     <h1>textarea文本域标签</h1>
+     <textarea cols="60">     </textarea>
+     <hr>
+     <h1>label标签</h1>
+     <input type="radio" name="sex" id="male"> <label for="male">男</label>
+     <input type="radio" name="sex" id="female"> <label for="female">女</label>
+     <br>
+     <label><input type="radio" name="sex"> 女</label>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // 假设银行存款的年利率为5%，问1000存多少年可以变成5000
+        let money = 1000;
+        let year = 0;
+        while(money < 5000){
+            money += money * 0.05;
+            year++;
+        }
+        alert("需要存" + year + "年");
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
